@@ -1,0 +1,1381 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Комплектации паровых котлов — Премиум Газ | Стандарт, Комфорт, Комфорт+</title>
+<meta name="description" content="Готовые решения для паровых котельных: комплектации Стандарт, Комфорт и Комфорт+. Деаэраторы, FV-сепараторы, BDV. Что входит, чем отличаются и что даёт заказчику.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<style>
+:root{
+  --ink:#0B1424;
+  --navy:#3441a9;
+  --navy-dark:#2A3489;
+  --navy-deep:#1B2470;
+  --surface:#FFFFFF;
+  --bg:#F7F8FB;
+  --outline:#DDE2EC;
+  --outline-strong:#C0C7D8;
+  --muted:#5A6478;
+  --ok:#1E7A3A;
+  --warn:#C24A2C;
+  --tint-std:#EEF2F8;
+  --tint-cmf:#E4ECFA;
+  --tint-cmfp:#FFF1DD;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"IBM Plex Sans",-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1240px;margin:0 auto;padding:24px}
+
+/* ===== Top NavBar ===== */
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--outline);box-shadow:0 1px 0 rgba(11,20,36,.02)}
+.nav-inner{max-width:1240px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:24px}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.nav-logo img{height:36px;display:block}
+.nav-links{display:flex;align-items:center;gap:6px;margin-left:auto}
+.nav-links a{color:var(--ink);text-decoration:none;padding:8px 14px;border-radius:6px;font-weight:500;font-size:14.5px;transition:background .15s}
+.nav-links a:hover{background:var(--bg)}
+.nav-cta{display:inline-flex;align-items:center;gap:6px;background:var(--navy);color:#fff!important;padding:10px 18px;border-radius:6px;font-weight:600!important;font-size:14.5px!important;text-decoration:none;transition:background .15s}
+.nav-cta:hover{background:var(--navy-dark)!important}
+.nav-burger{display:none;background:none;border:1px solid var(--outline);width:42px;height:42px;border-radius:6px;cursor:pointer;align-items:center;justify-content:center;margin-left:auto}
+.nav-burger span,.nav-burger span::before,.nav-burger span::after{display:block;width:18px;height:2px;background:var(--ink);position:relative;transition:transform .2s}
+.nav-burger span::before{content:"";position:absolute;top:-6px}
+.nav-burger span::after{content:"";position:absolute;top:6px}
+@media(max-width:880px){
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:8px;border-bottom:1px solid var(--outline);box-shadow:0 6px 16px rgba(11,20,36,.06)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:14px 16px;border-radius:0;font-size:15px}
+  .nav-cta{margin:8px;text-align:center}
+  .nav-burger{display:flex}
+}
+
+/* ===== Hero ===== */
+.hero{position:relative;padding:64px 36px 52px;background:linear-gradient(180deg,#1B2470 0%,#3441a9 100%);border-radius:10px;color:#fff;margin-bottom:36px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(1200px 400px at 20% 0%,rgba(255,255,255,.10),transparent 60%),repeating-linear-gradient(45deg,rgba(255,255,255,.03) 0 1px,transparent 1px 24px);pointer-events:none}
+.hero>*{position:relative}
+.hero h1{font-size:38px;line-height:1.12;margin:0 0 14px;font-weight:700;letter-spacing:-.4px}
+.hero p{font-size:17px;color:#D6DAEF;max-width:840px;margin:0 0 22px}
+.hero-cta{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--navy-deep);padding:14px 26px;border-radius:6px;font-weight:700;text-decoration:none;font-size:15px;transition:transform .15s,box-shadow .15s}
+.hero-cta:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.crumbs{font-size:12px;color:#A4ACDC;margin-bottom:16px;letter-spacing:.04em}
+.crumbs span{opacity:.75}
+
+/* ===== Typography & content ===== */
+h2{font-size:30px;font-weight:700;color:var(--ink);margin:64px 0 14px;letter-spacing:-.3px}
+h3{font-size:20px;font-weight:700;color:var(--ink);margin:30px 0 10px}
+h4{font-size:16px;font-weight:700;color:var(--ink);margin:20px 0 8px}
+p{margin:0 0 12px}
+.lede{font-size:17px;color:#324A6B}
+.label{display:inline-block;text-transform:uppercase;letter-spacing:.14em;font-size:11.5px;font-weight:600;color:var(--muted);padding:4px 0}
+
+/* ===== Cards & figures ===== */
+.fig{margin:24px 0 12px;padding:18px;background:var(--surface);border:1px solid var(--outline);border-radius:10px}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--muted);text-align:center;margin-top:8px;font-style:italic}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:24px 0}
+.card{background:var(--surface);border:1px solid var(--outline);border-radius:10px;padding:24px;position:relative}
+.card.std{background:linear-gradient(180deg,#fff,var(--tint-std))}
+.card.cmf{background:linear-gradient(180deg,#fff,var(--tint-cmf));border-color:var(--navy);box-shadow:0 8px 24px rgba(52,65,169,.10);transform:translateY(-2px)}
+.card.cmf::after{content:"Оптимальный выбор";position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;font-size:11px;font-weight:600;letter-spacing:.12em;padding:5px 14px;border-radius:999px;text-transform:uppercase;white-space:nowrap}
+.card.cmfp{background:linear-gradient(180deg,#fff,var(--tint-cmfp));border-color:#E8B07A}
+.card h3{margin-top:0}
+.badge{display:inline-block;padding:4px 10px;border-radius:4px;background:var(--navy);color:#fff;font-size:11px;font-weight:700;letter-spacing:.14em;margin-bottom:12px;text-transform:uppercase}
+.badge.cmfp{background:#8C4A0E}
+.badge.std{background:#4A5568}
+
+/* ===== Lists & tables ===== */
+ul.tick{list-style:none;padding:0;margin:0 0 12px}
+ul.tick li{position:relative;padding-left:24px;margin-bottom:6px}
+ul.tick li::before{content:"✓";position:absolute;left:0;top:0;color:var(--ok);font-weight:900}
+ul.cross{list-style:none;padding:0;margin:0 0 12px}
+ul.cross li{position:relative;padding-left:24px;margin-bottom:6px}
+ul.cross li::before{content:"✕";position:absolute;left:0;top:0;color:var(--warn);font-weight:900}
+.table-wrap{overflow-x:auto;margin:16px 0}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--outline);border-radius:8px;overflow:hidden;font-size:14px;min-width:560px}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--outline)}
+th{background:var(--bg);font-weight:700;color:var(--ink);text-transform:uppercase;letter-spacing:.06em;font-size:12.5px}
+tr:nth-child(even) td{background:#FBFCFE}
+
+/* ===== KPI tiles ===== */
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:18px 0}
+.kpi div{background:#fff;border:1px solid var(--outline);border-radius:8px;padding:16px}
+.kpi b{display:block;font-size:24px;color:var(--navy);font-weight:700;margin-bottom:4px;line-height:1.1}
+.kpi span{font-size:13px;color:var(--muted)}
+
+/* ===== Callouts ===== */
+.note{background:#FFF7E6;border-left:4px solid #E8843A;padding:14px 18px;border-radius:6px;margin:18px 0;font-size:14.5px}
+.note b{color:#8C4A0E}
+.warn{background:#FDECEC;border-left:4px solid var(--warn);padding:14px 18px;border-radius:6px;margin:18px 0;font-size:14.5px}
+.warn b{color:var(--warn)}
+.good{background:#EAF5EA;border-left:4px solid var(--ok);padding:14px 18px;border-radius:6px;margin:18px 0;font-size:14.5px}
+.good b{color:var(--ok)}
+
+/* ===== Inline CTA block ===== */
+.cta{margin:50px 0 20px;padding:36px;background:linear-gradient(135deg,var(--navy-deep),var(--navy));color:#fff;border-radius:10px;text-align:center}
+.cta h3{color:#fff;margin:0 0 10px;font-size:24px}
+.cta p{color:#D6DAEF;margin:0 0 18px}
+.cta a{display:inline-block;padding:14px 32px;background:#fff;color:var(--navy-deep);text-decoration:none;border-radius:6px;font-weight:700;font-size:16px}
+
+/* ===== TOC ===== */
+.toc{background:#fff;border:1px solid var(--outline);border-radius:10px;padding:18px 22px;margin:0 0 28px}
+.toc h4{margin:0 0 10px;font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.14em;font-weight:600}
+.toc ol{margin:0;padding-left:20px;columns:2;column-gap:30px;font-size:14.5px}
+.toc a{color:var(--navy);text-decoration:none}
+.toc a:hover{text-decoration:underline}
+
+/* ===== Advantages 4 columns ===== */
+.adv{margin:48px 0;padding:36px;background:#fff;border:1px solid var(--outline);border-radius:10px}
+.adv-title{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.14em;font-weight:600;margin:0 0 22px}
+.adv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.adv-item .adv-icon{width:48px;height:48px;border:1.5px solid var(--navy);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--navy);margin-bottom:14px}
+.adv-item h4{margin:0 0 6px;font-size:16px}
+.adv-item p{font-size:14px;color:var(--muted);margin:0;line-height:1.5}
+@media(max-width:900px){.adv-grid{grid-template-columns:repeat(2,1fr);gap:24px}}
+@media(max-width:520px){.adv-grid{grid-template-columns:1fr}}
+
+/* ===== Catalog component cards ===== */
+.catalog{margin:48px 0}
+.catalog h2{margin-top:0}
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:18px}
+.cat-card{background:#fff;border:1px solid var(--outline);border-radius:10px;overflow:hidden;transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column}
+.cat-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(11,20,36,.08)}
+.cat-card .cat-img{height:200px;background-color:#E4ECFA;background-size:cover;background-position:center;background-repeat:no-repeat}
+.cat-card .cat-body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cat-card .cat-label{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.14em;font-weight:600}
+.cat-card .cat-title{font-size:19px;font-weight:700;color:var(--ink);margin:0}
+.cat-card .cat-desc{font-size:14px;color:var(--muted);margin:0;flex:1}
+.cat-card .cat-link{display:inline-flex;align-items:center;gap:6px;color:var(--navy);font-weight:600;font-size:14.5px;text-decoration:none;margin-top:8px}
+.cat-card .cat-link:hover{color:var(--navy-dark)}
+@media(max-width:900px){.cat-grid{grid-template-columns:1fr}}
+
+/* ===== Lead form ===== */
+.lead{margin:48px 0 24px;padding:36px;background:#fff;border:1px solid var(--outline);border-radius:10px}
+.lead h2{margin:0 0 10px}
+.lead p.lede{margin:0 0 24px;color:var(--muted)}
+.lead-form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.lead-form .full{grid-column:1/-1}
+.lead-form label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.lead-form input,.lead-form textarea{font:inherit;font-size:15px;text-transform:none;letter-spacing:0;color:var(--ink);padding:12px 14px;border:1px solid var(--outline-strong);border-radius:6px;background:#fff;min-height:44px;transition:border-color .15s,box-shadow .15s}
+.lead-form input:focus,.lead-form textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(52,65,169,.15)}
+.lead-form textarea{min-height:110px;resize:vertical}
+.lead-submit{background:var(--navy);color:#fff;border:none;padding:14px 28px;border-radius:6px;font-weight:700;font-size:15px;cursor:pointer;transition:background .15s;justify-self:start}
+.lead-submit:hover{background:var(--navy-dark)}
+.lead-submit:disabled{background:var(--outline-strong);cursor:not-allowed}
+.lead-foot{font-size:12px;color:var(--muted);margin-top:14px}
+.lead-msg{padding:12px 14px;border-radius:6px;font-size:14px;margin-top:14px;display:none}
+.lead-msg.ok{display:block;background:#EAF5EA;color:var(--ok);border:1px solid #A6D0A6}
+.lead-msg.err{display:block;background:#FDECEC;color:var(--warn);border:1px solid #E0A8A8}
+@media(max-width:700px){.lead-form{grid-template-columns:1fr}}
+
+/* ===== Footer Deep Navy ===== */
+.ftr{background:var(--navy-deep);color:#D6DAEF;margin-top:60px;padding:48px 0 24px}
+.ftr-inner{max-width:1240px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:36px}
+.ftr h5{margin:0 0 14px;color:#fff;font-size:12.5px;text-transform:uppercase;letter-spacing:.16em;font-weight:600}
+.ftr p,.ftr li,.ftr a{font-size:14px;line-height:1.7;color:#A4ACDC}
+.ftr a{text-decoration:none}
+.ftr a:hover{color:#fff}
+.ftr ul{list-style:none;padding:0;margin:0}
+.ftr-bottom{max-width:1240px;margin:36px auto 0;padding:18px 24px 0;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12.5px;color:#7A82B7}
+@media(max-width:800px){.ftr-inner{grid-template-columns:1fr;gap:24px}}
+
+@media(max-width:900px){
+  .grid3,.kpi{grid-template-columns:1fr}
+  .hero h1{font-size:28px}
+  h2{font-size:24px}
+  .wrap{padding:16px}
+  .hero{padding:48px 24px 36px}
+  .card.cmf{transform:none}
+}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="/komplcldcld/">
+      <img src="assets/logo.svg" alt="Премиум Газ">
+    </a>
+    <button class="nav-burger" type="button" aria-label="Меню" onclick="document.querySelector('.nav-links').classList.toggle('open')"><span></span></button>
+    <nav class="nav-links">
+      <a href="https://kotelgavno.ru/komplektacii" target="_blank" rel="noopener">3D Комплектации</a>
+      <a href="https://kotelpremium.ru/" target="_blank" rel="noopener">Продукция</a>
+      <a href="https://kotelpremium.ru/" target="_blank" rel="noopener">Калькуляторы</a>
+      <a href="#form" class="nav-cta">Запросить стоимость</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+
+
+<section class="hero">
+  <div class="crumbs"><span>kotelpremium.ru</span> / <span>Паровые котлы</span> / Комплектации</div>
+  <h1>Готовые решения для паровых котельных</h1>
+  <p>Комплектации Стандарт, Комфорт и Комфорт+. Деаэраторы, FV-сепараторы и BDV-баки охлаждения стоков. Что входит, чем отличаются и что это даёт заказчику — в технике и в деньгах.</p>
+  <a class="hero-cta" href="#form">Получить консультацию →</a>
+</section>
+
+<nav class="toc">
+  <h4>Содержание</h4>
+  <ol>
+    <li><a href="#sravnenie">Три комплектации: коротко</a></li>
+    <li><a href="#standart">Стандарт (ранее Эконом)</a></li>
+    <li><a href="#komfort">Комфорт</a></li>
+    <li><a href="#komfortplus">Комфорт+</a></li>
+    <li><a href="#modulyaciya">Модуляция питательной воды</a></li>
+    <li><a href="#samodiag">Самодиагностика датчиков</a></li>
+    <li><a href="#deaerator">Деаэратор</a></li>
+    <li><a href="#fv">FV — сепаратор продувок</a></li>
+    <li><a href="#bdv">BDV — бак охлаждения стоков</a></li>
+    <li><a href="#obvyazka">Общая обвязка котельной</a></li>
+    <li><a href="#vybor">Как выбрать комплектацию</a></li>
+  </ol>
+</nav>
+
+<section id="sravnenie">
+<h2>Три комплектации — за минуту</h2>
+<p class="lede">Каждый паровой котёл «Премиум Газ» поставляется в одной из трёх комплектаций. Они отличаются автоматикой, датчиками, стабильностью давления и возможностью масштабирования.</p>
+
+<div class="fig">
+  <svg viewBox="0 0 1200 720" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Arial, sans-serif">
+  <defs>
+    <linearGradient id="gStd" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#E8EEF7"/><stop offset="100%" stop-color="#C7D3E6"/>
+    </linearGradient>
+    <linearGradient id="gCmf" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#E1ECFB"/><stop offset="100%" stop-color="#9BB7E6"/>
+    </linearGradient>
+    <linearGradient id="gCmfP" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#FFE6C2"/><stop offset="100%" stop-color="#E89B3C"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="720" fill="#FAFBFD"/>
+  <text x="600" y="48" text-anchor="middle" font-size="28" font-weight="700" fill="#1F3357">Три комплектации паровых котлов</text>
+  <text x="600" y="78" text-anchor="middle" font-size="15" fill="#5A6B85">Стандарт — Комфорт — Комфорт+ : что входит и для кого</text>
+
+  <!-- Стандарт -->
+  <g filter="url(#sh)">
+    <rect x="40" y="120" width="360" height="540" rx="14" fill="url(#gStd)" stroke="#B7C4DB" stroke-width="1.5"/>
+  </g>
+  <rect x="40" y="120" width="360" height="64" rx="14" fill="#4A6691"/>
+  <text x="220" y="158" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">СТАНДАРТ</text>
+  <text x="220" y="178" text-anchor="middle" font-size="13" fill="#D6E0F1">базовая, для большинства производств</text>
+
+  <text x="60" y="215" font-size="14" font-weight="700" fill="#1F3357">Автоматика</text>
+  <text x="60" y="235" font-size="13" fill="#324A6B">Релейная (вкл/выкл)</text>
+
+  <text x="60" y="265" font-size="14" font-weight="700" fill="#1F3357">Датчики уровня</text>
+  <text x="60" y="285" font-size="13" fill="#324A6B">Дискретные: 2 аварийных нижних,</text>
+  <text x="60" y="303" font-size="13" fill="#324A6B">1 аварийный верхний, 2 рабочих</text>
+
+  <text x="60" y="333" font-size="14" font-weight="700" fill="#1F3357">Датчики давления</text>
+  <text x="60" y="353" font-size="13" fill="#324A6B">Реле давления 1-й и 2-й ступени,</text>
+  <text x="60" y="371" font-size="13" fill="#324A6B">аварийное реле максимального</text>
+
+  <text x="60" y="401" font-size="14" font-weight="700" fill="#1F3357">Разбег давления</text>
+  <text x="60" y="421" font-size="20" font-weight="800" fill="#2C3E50">≈ 0,5 кг/см²</text>
+
+  <text x="60" y="455" font-size="14" font-weight="700" fill="#1F3357">Каскад котлов</text>
+  <text x="60" y="475" font-size="13" fill="#C03A3A">не поддерживается</text>
+
+  <text x="60" y="505" font-size="14" font-weight="700" fill="#1F3357">Опции и модуляция</text>
+  <text x="60" y="525" font-size="13" fill="#C03A3A">не добавляются</text>
+
+  <rect x="60" y="555" width="320" height="80" rx="8" fill="#fff" stroke="#B7C4DB"/>
+  <text x="76" y="580" font-size="13" font-weight="700" fill="#1F3357">Кому подходит</text>
+  <text x="76" y="601" font-size="12" fill="#324A6B">Небольшие котельные, строгий бюджет,</text>
+  <text x="76" y="619" font-size="12" fill="#324A6B">допустим разбег ±0,25 кг/см², расширения нет</text>
+
+  <!-- Комфорт -->
+  <g filter="url(#sh)">
+    <rect x="420" y="120" width="360" height="540" rx="14" fill="url(#gCmf)" stroke="#7A98C7" stroke-width="1.5"/>
+  </g>
+  <rect x="420" y="120" width="360" height="64" rx="14" fill="#27518F"/>
+  <text x="600" y="158" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">КОМФОРТ</text>
+  <text x="600" y="178" text-anchor="middle" font-size="13" fill="#D6E0F1">универсальная, гибкая, опционная</text>
+
+  <text x="440" y="215" font-size="14" font-weight="700" fill="#1F3357">Автоматика</text>
+  <text x="440" y="235" font-size="13" fill="#324A6B">Программируемое реле (ПР200)</text>
+
+  <text x="440" y="265" font-size="14" font-weight="700" fill="#1F3357">Датчики уровня</text>
+  <text x="440" y="285" font-size="13" fill="#324A6B">База: дискретные (как Стандарт).</text>
+  <text x="440" y="303" font-size="13" fill="#324A6B">Опция: аналоговый 4–20 мА</text>
+
+  <text x="440" y="333" font-size="14" font-weight="700" fill="#1F3357">Датчики давления</text>
+  <text x="440" y="353" font-size="13" fill="#324A6B">Аналоговый 4–20 мА + аварийное</text>
+  <text x="440" y="371" font-size="13" fill="#324A6B">реле максимального давления</text>
+
+  <text x="440" y="401" font-size="14" font-weight="700" fill="#1F3357">Разбег давления</text>
+  <text x="440" y="421" font-size="20" font-weight="800" fill="#2C3E50">≈ 0,5 кг/см² (≈0,2 с модуляцией)</text>
+
+  <text x="440" y="455" font-size="14" font-weight="700" fill="#1F3357">Каскад котлов</text>
+  <text x="440" y="475" font-size="13" fill="#2E7D32">до 6 шт. (опция, каскадный шкаф)</text>
+
+  <text x="440" y="505" font-size="14" font-weight="700" fill="#1F3357">Опции</text>
+  <text x="440" y="525" font-size="13" fill="#324A6B">Модуляция питательной воды,</text>
+  <text x="440" y="543" font-size="13" fill="#324A6B">каскадный шкаф, ГПЗ с электроприводом</text>
+
+  <rect x="440" y="565" width="320" height="80" rx="8" fill="#fff" stroke="#7A98C7"/>
+  <text x="456" y="590" font-size="13" font-weight="700" fill="#1F3357">Кому подходит</text>
+  <text x="456" y="611" font-size="12" fill="#324A6B">Возможен рост производства, нужна</text>
+  <text x="456" y="629" font-size="12" fill="#324A6B">опция стабильности или будущий каскад</text>
+
+  <!-- Комфорт+ -->
+  <g filter="url(#sh)">
+    <rect x="800" y="120" width="360" height="540" rx="14" fill="url(#gCmfP)" stroke="#C77A1F" stroke-width="1.5"/>
+  </g>
+  <rect x="800" y="120" width="360" height="64" rx="14" fill="#8C4A0E"/>
+  <text x="980" y="158" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">КОМФОРТ+</text>
+  <text x="980" y="178" text-anchor="middle" font-size="13" fill="#FFE8C2">премиум, всё включено</text>
+
+  <text x="820" y="215" font-size="14" font-weight="700" fill="#3B2410">Автоматика</text>
+  <text x="820" y="235" font-size="13" fill="#5A3A18">ПЛК с дисплеем (промышленный)</text>
+
+  <text x="820" y="265" font-size="14" font-weight="700" fill="#3B2410">Датчики уровня</text>
+  <text x="820" y="285" font-size="13" fill="#5A3A18">Аналоговые 4–20 мА</text>
+  <text x="820" y="303" font-size="13" fill="#5A3A18">+ самодиагностика каждые 24 ч</text>
+
+  <text x="820" y="333" font-size="14" font-weight="700" fill="#3B2410">Датчики давления</text>
+  <text x="820" y="353" font-size="13" fill="#5A3A18">Аналоговый 4–20 мА + аварийное</text>
+  <text x="820" y="371" font-size="13" fill="#5A3A18">реле максимального давления</text>
+
+  <text x="820" y="401" font-size="14" font-weight="700" fill="#3B2410">Разбег давления</text>
+  <text x="820" y="421" font-size="20" font-weight="800" fill="#3B2410">≈ 0,2 кг/см² (по умолчанию)</text>
+
+  <text x="820" y="455" font-size="14" font-weight="700" fill="#3B2410">Каскад котлов</text>
+  <text x="820" y="475" font-size="13" fill="#2E7D32">готовность из коробки</text>
+
+  <text x="820" y="505" font-size="14" font-weight="700" fill="#3B2410">Модуляция</text>
+  <text x="820" y="525" font-size="13" fill="#5A3A18">включена по умолчанию</text>
+
+  <rect x="820" y="555" width="320" height="80" rx="8" fill="#fff" stroke="#C77A1F"/>
+  <text x="836" y="580" font-size="13" font-weight="700" fill="#3B2410">Кому подходит</text>
+  <text x="836" y="601" font-size="12" fill="#5A3A18">Критичное производство, простой = убытки,</text>
+  <text x="836" y="619" font-size="12" fill="#5A3A18">максимальная надёжность и автоматизация</text>
+
+  <text x="600" y="700" text-anchor="middle" font-size="12" fill="#6B7A93">Подпись: Сравнительная характеристика трёх комплектаций паровых котлов «Премиум Газ»</text>
+</svg>
+
+  <div class="cap">Рис. 1. Сравнительная характеристика трёх комплектаций паровых котлов</div>
+</div>
+
+<div class="grid3">
+  <div class="card std"><span class="badge std">Стандарт</span><h3>База, надёжно</h3><p>Релейная автоматика, дискретные датчики уровня, реле давления. Лучшее соотношение цена/надёжность для типового производства.</p></div>
+  <div class="card cmf"><span class="badge">Комфорт</span><h3>Гибкость и опции</h3><p>Программируемое реле, аналоговый датчик давления 4–20 мА, поддержка каскада и модуляции питательной воды.</p></div>
+  <div class="card cmfp"><span class="badge cmfp">Комфорт+</span><h3>Премиум, всё включено</h3><p>ПЛК с дисплеем, аналоговые датчики уровня с самодиагностикой, модуляция питательной воды по умолчанию, каскад «из коробки».</p></div>
+</div>
+</section>
+
+<section class="adv">
+  <p class="adv-title">Почему «Премиум Газ»</p>
+  <div class="adv-grid">
+    <div class="adv-item">
+      <div class="adv-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M21 12a9 9 0 1 1-6.2-8.55"/></svg></div>
+      <h4>Заводское качество</h4>
+      <p>Серийное производство, испытания каждого котла на стенде, паспорт ФНП ОРПД на каждое изделие.</p>
+    </div>
+    <div class="adv-item">
+      <div class="adv-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a3 3 0 0 0-4.2 4.2L3 18l3 3 7.5-7.5a3 3 0 0 0 4.2-4.2l-2.6 2.6-2-2 2.6-2.6z"/></svg></div>
+      <h4>Быстрый монтаж</h4>
+      <p>Шеф-монтаж, документация и обвязка готовятся на заводе — ввод в эксплуатацию за 2–4 недели.</p>
+    </div>
+    <div class="adv-item">
+      <div class="adv-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg></div>
+      <h4>Совместимость</h4>
+      <p>Котлы, деаэраторы, FV и BDV рассчитаны как единая система — без «костылей» и переходников.</p>
+    </div>
+    <div class="adv-item">
+      <div class="adv-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14l8-4"/><circle cx="9" cy="10" r="1.2" fill="currentColor"/><circle cx="15" cy="14" r="1.2" fill="currentColor"/></svg></div>
+      <h4>Экономия ресурса</h4>
+      <p>Возврат тепла с FV в деаэратор, модуляция питательной воды — окупаемость связки 1–2 сезона.</p>
+    </div>
+  </div>
+</section>
+
+<section id="standart">
+<h2>Стандарт — базовая комплектация (ранее «Эконом»)</h2>
+<p class="lede">Проверенное временем решение для большинства производств, где допускается небольшой разбег давления пара и нет планов на расширение.</p>
+
+<h3>Что входит</h3>
+<ul class="tick">
+  <li><b>Автоматика:</b> релейная (вкл/выкл) — шкаф с электромеханическими реле.</li>
+  <li><b>Датчики уровня:</b> 2 аварийных нижних, 1 аварийный верхний, 2 рабочих — все дискретные.</li>
+  <li><b>Указатели уровня:</b> 2 шт., визуальный контроль оператором (стекло, турецкого производства).</li>
+  <li><b>Датчики давления:</b> реле 1-й и 2-й ступени горелки, аварийное реле максимального давления.</li>
+  <li><b>Арматура:</b> запорные клапаны, 2 предохранительных клапана, ГПЗ с ручным приводом, воздушники.</li>
+  <li><b>Продувка:</b> верхняя и нижняя, контроллер продувки, охладитель проб (по умолчанию).</li>
+</ul>
+
+<h3>Как работает цикл</h3>
+<p>Питательный насос наполняет котёл, дискретные датчики уровня дают команды «есть вода» / «нет воды». Горелка управляется по двум ступеням через реле давления. По мере расхода пара уровень падает, насос снова включается. Возникает естественный «разбег» параметров.</p>
+
+<div class="kpi">
+  <div><b>≈ 200–500 л</b><span>объём «разбега» воды между min и max</span></div>
+  <div><b>2–3 мин</b><span>цикл заполнения котла</span></div>
+  <div><b>≈ 0,5 кг/см²</b><span>разбег давления пара</span></div>
+  <div><b>100 %</b><span>относительная цена (база сравнения)</span></div>
+</div>
+
+<h4>Что даёт заказчику</h4>
+<ul class="tick">
+  <li>Самая низкая стоимость владения на старте.</li>
+  <li>Простая электромеханика — ремонтопригодность силами штатного электрика.</li>
+  <li>Минимум настроек, минимум «электроники, которая может сломаться».</li>
+</ul>
+
+<h4>Ограничения</h4>
+<ul class="cross">
+  <li>Не сводится в каскад (несколько котлов в одну систему).</li>
+  <li>Нельзя добавить модуляцию питательной воды.</li>
+  <li>Разбег ≈ 0,5 кг/см² может быть неприемлем для пищевки, фармы, электроники.</li>
+</ul>
+
+<div class="note"><b>Когда выбирать.</b> Производство стабильное, один котёл, бюджет в приоритете, расширения не планируется. Технолог не предъявляет жёстких требований к стабильности давления.</div>
+</section>
+
+<section id="komfort">
+<h2>Комфорт — универсальная гибкость</h2>
+<p class="lede">Сердце комплектации — программируемое реле (ПР200). По умолчанию работает как «продвинутый Стандарт», но в любой момент закладывается возможность добавить модуляцию питательной воды и/или связать котёл в каскад.</p>
+
+<h3>Что входит по умолчанию</h3>
+<ul class="tick">
+  <li><b>Автоматика:</b> программируемое реле, работает с дискретными и аналоговыми сигналами.</li>
+  <li><b>Датчики уровня:</b> те же дискретные, что и в Стандарте.</li>
+  <li><b>Датчик давления:</b> аналоговый 4–20 мА + аварийное реле максимального давления.</li>
+  <li><b>Арматура и продувка:</b> то же, что в Стандарте.</li>
+</ul>
+
+<h3>Опции Комфорта</h3>
+<table>
+<tr><th>Опция</th><th>Что входит</th><th>Что даёт</th></tr>
+<tr><td><b>Модуляция питательной воды</b></td><td>Аналоговый датчик рабочего уровня + клапан с электроприводом на питательной линии</td><td>Стабильность давления, разбег падает с 0,5 до 0,2 кг/см²</td></tr>
+<tr><td><b>Каскадный шкаф управления</b></td><td>Отдельный шкаф + датчик давления на общем паровом коллекторе</td><td>Управление 2–6 котлов как единой системой, автоматическая ротация</td></tr>
+<tr><td><b>ГПЗ с электроприводом</b></td><td>Главная паровая задвижка + датчик обратной связи 4–20 мА</td><td>Обязательна при каскаде — каскадный шкаф должен «видеть» состояние задвижки</td></tr>
+</table>
+
+<div class="warn"><b>Важно.</b> Модуляцию питательной воды нужно заказывать <u>сразу при заказе котла</u>. Логика модуляции прошивается в контроллер, и поздняя доустановка — это фактически переделка системы управления.</div>
+
+<h3>Сценарии</h3>
+<ul class="tick">
+  <li><b>«Нужна стабильность, но один котёл»</b> — Комфорт + опция «Модуляция».</li>
+  <li><b>«Несколько котлов, работают независимо»</b> — несколько Комфортов без каскадного шкафа (дешевле).</li>
+  <li><b>«Несколько котлов в одной системе»</b> — Комфорты + каскадный шкаф + ГПЗ с электроприводом.</li>
+</ul>
+
+<div class="good"><b>Цена vs Стандарт:</b> переплата ≈ 10 % за всю комплектацию, но Комфорт оставляет открытыми все будущие сценарии — модуляцию, каскад, расширение.</div>
+</section>
+
+<section id="komfortplus">
+<h2>Комфорт+ — премиальное решение</h2>
+<p class="lede">Это «всё включено» из коробки: промышленный ПЛК с дисплеем, аналоговые датчики уровня с самодиагностикой, модуляция питательной воды по умолчанию, готовность к каскаду.</p>
+
+<h3>Что входит</h3>
+<ul class="tick">
+  <li><b>Автоматика:</b> ПЛК с большим дисплеем — визуализация параметров, история событий, сетевые интерфейсы.</li>
+  <li><b>Датчики уровня:</b> аналоговые 4–20 мА + аварийные с функцией самодиагностики (проверка раз в 24 ч).</li>
+  <li><b>Датчики давления:</b> аналоговый 4–20 мА + аварийное реле максимума.</li>
+  <li><b>Модуляция питательной воды:</b> по умолчанию — разбег давления ≈ 0,2 кг/см².</li>
+  <li><b>Готовность к каскаду:</b> ПЛК и логика уже настроены, нужен только каскадный шкаф при подключении второго котла.</li>
+  <li><b>Отдельные контроллеры продувок,</b> расширенная диагностика.</li>
+</ul>
+
+<h3>Сравнение Комфорт vs Комфорт+</h3>
+<table>
+<tr><th>Параметр</th><th>Комфорт</th><th>Комфорт+</th></tr>
+<tr><td>Автоматика</td><td>Программируемое реле</td><td>ПЛК с дисплеем</td></tr>
+<tr><td>Рабочий датчик уровня</td><td>Дискретный (база) / аналоговый (опция)</td><td>Аналоговый по умолчанию</td></tr>
+<tr><td>Самодиагностика датчиков</td><td>Нет</td><td>Есть (раз в сутки)</td></tr>
+<tr><td>Модуляция питательной воды</td><td>Опция</td><td>По умолчанию</td></tr>
+<tr><td>Разбег давления</td><td>≈ 0,5 кг/см² (≈ 0,2 с опцией)</td><td>≈ 0,2 кг/см²</td></tr>
+<tr><td>Каскад</td><td>С каскадным шкафом</td><td>Готов «из коробки»</td></tr>
+<tr><td>Цена (отн.)</td><td>≈ 110 %</td><td>≈ 125–130 %</td></tr>
+</table>
+
+<div class="note"><b>Почему Комфорт+ выгоднее «собранного» Комфорта.</b> Если взять Комфорт и доукомплектовать его модуляцией, ПЛК и датчиками с самодиагностикой, ценник всё равно подберётся к Комфорт+, но без оптимизированного набора компонентов и без заводской интеграции.</div>
+</section>
+
+<section id="modulyaciya">
+<h2>Модуляция питательной воды: что меняется на графике</h2>
+<p>Релейная автоматика управляет насосом по принципу «вкл/выкл»: уровень упал → насос включился до верхнего уровня → выключился. За эти 2–3 минуты давление пара успевает «гулять» на ≈ 0,5 кг/см². Модуляция работает иначе: аналоговый датчик уровня видит реальное значение, ПИД-регулятор плавно открывает клапан с электроприводом, и насос подаёт воду ровно столько, сколько уходит на парообразование.</p>
+
+<div class="fig">
+  <svg viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Arial, sans-serif">
+  <rect width="1200" height="600" fill="#FAFBFD"/>
+  <text x="600" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#1F3357">Релейная автоматика vs. Модуляция питательной воды</text>
+  <text x="600" y="64" text-anchor="middle" font-size="14" fill="#5A6B85">График стабильности давления пара во времени</text>
+
+  <!-- Левый график: релейная -->
+  <g transform="translate(60,110)">
+    <text x="240" y="-8" text-anchor="middle" font-size="16" font-weight="700" fill="#1F3357">Релейная автоматика (Стандарт)</text>
+    <rect x="0" y="0" width="480" height="320" fill="#fff" stroke="#C7D3E6"/>
+    <!-- оси -->
+    <line x1="40" y1="20" x2="40" y2="290" stroke="#3A4A66" stroke-width="1.5"/>
+    <line x1="40" y1="290" x2="470" y2="290" stroke="#3A4A66" stroke-width="1.5"/>
+    <!-- уровни -->
+    <line x1="40" y1="80" x2="470" y2="80" stroke="#C03A3A" stroke-dasharray="4 4" stroke-width="1"/>
+    <line x1="40" y1="200" x2="470" y2="200" stroke="#C03A3A" stroke-dasharray="4 4" stroke-width="1"/>
+    <line x1="40" y1="140" x2="470" y2="140" stroke="#2E7D32" stroke-dasharray="2 4" stroke-width="1"/>
+    <text x="50" y="76" font-size="11" fill="#C03A3A">Max 6,25 кг/см²</text>
+    <text x="50" y="135" font-size="11" fill="#2E7D32">Уставка 6,00</text>
+    <text x="50" y="216" font-size="11" fill="#C03A3A">Min 5,75 кг/см²</text>
+    <!-- пилообразный график -->
+    <polyline fill="none" stroke="#27518F" stroke-width="2.5" points="
+      40,140
+      80,80 130,200 180,80 230,200 280,80 330,200 380,80 430,200 460,140
+    "/>
+    <!-- стрелка разбега -->
+    <line x1="430" y1="80" x2="430" y2="200" stroke="#C03A3A" stroke-width="1.5" marker-end="url(#arr)" marker-start="url(#arr)"/>
+    <text x="444" y="146" font-size="12" font-weight="700" fill="#C03A3A">≈0,5 кг/см²</text>
+    <text x="240" y="312" text-anchor="middle" font-size="11" fill="#5A6B85">Время →</text>
+    <text x="14" y="155" font-size="11" fill="#5A6B85" transform="rotate(-90 14 155)">Давление пара</text>
+  </g>
+
+  <!-- Правый график: модуляция -->
+  <g transform="translate(660,110)">
+    <text x="240" y="-8" text-anchor="middle" font-size="16" font-weight="700" fill="#1F3357">Модуляция питательной воды (Комфорт/Комфорт+)</text>
+    <rect x="0" y="0" width="480" height="320" fill="#fff" stroke="#C7D3E6"/>
+    <line x1="40" y1="20" x2="40" y2="290" stroke="#3A4A66" stroke-width="1.5"/>
+    <line x1="40" y1="290" x2="470" y2="290" stroke="#3A4A66" stroke-width="1.5"/>
+    <line x1="40" y1="125" x2="470" y2="125" stroke="#C03A3A" stroke-dasharray="4 4" stroke-width="1"/>
+    <line x1="40" y1="155" x2="470" y2="155" stroke="#C03A3A" stroke-dasharray="4 4" stroke-width="1"/>
+    <line x1="40" y1="140" x2="470" y2="140" stroke="#2E7D32" stroke-dasharray="2 4" stroke-width="1"/>
+    <text x="50" y="121" font-size="11" fill="#C03A3A">Max 6,10 кг/см²</text>
+    <text x="50" y="136" font-size="11" fill="#2E7D32">Уставка 6,00</text>
+    <text x="50" y="172" font-size="11" fill="#C03A3A">Min 5,90 кг/см²</text>
+    <polyline fill="none" stroke="#27518F" stroke-width="2.5" points="
+      40,140
+      80,135 120,145 160,138 200,142 240,135 280,144 320,138 360,142 400,135 440,144 460,140
+    "/>
+    <line x1="430" y1="125" x2="430" y2="155" stroke="#C03A3A" stroke-width="1.5" marker-end="url(#arr)" marker-start="url(#arr)"/>
+    <text x="444" y="145" font-size="12" font-weight="700" fill="#C03A3A">≈0,2 кг/см²</text>
+    <text x="240" y="312" text-anchor="middle" font-size="11" fill="#5A6B85">Время →</text>
+    <text x="14" y="155" font-size="11" fill="#5A6B85" transform="rotate(-90 14 155)">Давление пара</text>
+  </g>
+
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+      <polygon points="0,0 10,5 0,10" fill="#C03A3A"/>
+    </marker>
+  </defs>
+
+  <!-- Итоги -->
+  <g transform="translate(60,470)">
+    <rect x="0" y="0" width="480" height="90" rx="8" fill="#FDECEC" stroke="#E0A8A8"/>
+    <text x="20" y="28" font-size="13" font-weight="700" fill="#A02020">Без модуляции</text>
+    <text x="20" y="50" font-size="12" fill="#5A2222">Разбег уровня воды 10–15 %, разбег давления ≈0,5 кг/см²</text>
+    <text x="20" y="70" font-size="12" fill="#5A2222">Реакция системы — 2–3 минуты</text>
+  </g>
+  <g transform="translate(660,470)">
+    <rect x="0" y="0" width="480" height="90" rx="8" fill="#E8F4E8" stroke="#A6D0A6"/>
+    <text x="20" y="28" font-size="13" font-weight="700" fill="#2E7D32">С модуляцией (ПИД-регулирование)</text>
+    <text x="20" y="50" font-size="12" fill="#1F4E1F">Разбег уровня воды 1–2 %, разбег давления ≈0,2 кг/см²</text>
+    <text x="20" y="70" font-size="12" fill="#1F4E1F">Реакция системы — секунды</text>
+  </g>
+  <text x="600" y="588" text-anchor="middle" font-size="11" fill="#6B7A93">Подпись: Разница в стабильности давления пара при релейном управлении и при модуляции питательной воды</text>
+</svg>
+
+  <div class="cap">Рис. 2. Разница в стабильности давления пара при релейном управлении и при модуляции питательной воды</div>
+</div>
+
+<h3>Когда модуляция нужна</h3>
+<ul class="tick">
+  <li>Производство белого сахара — критичная стабильность параметров пара.</li>
+  <li>Фармацевтика — недопустимы скачки давления.</li>
+  <li>Электротехника, точные пищевые производства.</li>
+  <li>Технолог явно требует разбег ≤ 0,2 кг/см².</li>
+</ul>
+
+<h3>Когда модуляция не нужна</h3>
+<ul class="cross">
+  <li>Отопление, ГВС, кипячение воды.</li>
+  <li>Процессы, где разбег 0,5 кг/см² не сказывается на качестве продукции.</li>
+</ul>
+</section>
+
+<section id="samodiag">
+<h2>Самодиагностика датчиков — только в Комфорт+</h2>
+<p>Аварийные датчики уровня находятся в воде и срабатывают редко — раз в 2–5 лет. За это время датчик может тихо умереть, и об этом никто не узнает. Когда наступает реальная авария — насос сломался, воды нет — датчик должен разорвать цепь питания горелки. А он не разорвёт. Котёл «сваривается».</p>
+
+<div class="fig">
+  <svg viewBox="0 0 1200 500" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Arial, sans-serif">
+  <rect width="1200" height="500" fill="#FAFBFD"/>
+  <text x="600" y="42" text-anchor="middle" font-size="24" font-weight="700" fill="#1F3357">Самодиагностика датчиков — только в КОМФОРТ+</text>
+  <text x="600" y="64" text-anchor="middle" font-size="14" fill="#5A6B85">Аварийный датчик проверяет сам себя раз в сутки. ПЛК фиксирует — «жив».</text>
+
+  <!-- Без самодиагностики -->
+  <g transform="translate(40,100)">
+    <rect x="0" y="0" width="540" height="340" rx="14" fill="#FDECEC" stroke="#E0A8A8" stroke-width="1.5"/>
+    <text x="270" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#A02020">Без самодиагностики (Стандарт, Комфорт)</text>
+    <!-- ось времени -->
+    <line x1="40" y1="200" x2="500" y2="200" stroke="#5A2222" stroke-width="2"/>
+    <line x1="40" y1="195" x2="40" y2="205" stroke="#5A2222" stroke-width="2"/>
+    <line x1="500" y1="195" x2="500" y2="205" stroke="#5A2222" stroke-width="2"/>
+    <text x="40" y="225" text-anchor="middle" font-size="11" fill="#5A2222">установка</text>
+    <text x="500" y="225" text-anchor="middle" font-size="11" fill="#5A2222">5 лет спустя</text>
+    <!-- датчик -->
+    <circle cx="40" cy="200" r="14" fill="#fff" stroke="#2E7D32" stroke-width="2"/>
+    <text x="40" y="170" text-anchor="middle" font-size="11" fill="#2E7D32">жив</text>
+    <!-- датчик умер 2 года спустя -->
+    <circle cx="240" cy="200" r="14" fill="#fff" stroke="#A02020" stroke-width="2" stroke-dasharray="2 2"/>
+    <text x="240" y="170" text-anchor="middle" font-size="11" font-weight="700" fill="#A02020">умер</text>
+    <text x="240" y="245" text-anchor="middle" font-size="10" fill="#5A2222">никто не заметил</text>
+    <!-- авария -->
+    <polygon points="500,200 480,180 480,220" fill="#A02020"/>
+    <text x="475" y="170" text-anchor="end" font-size="13" font-weight="700" fill="#A02020">АВАРИЯ:</text>
+    <text x="475" y="186" text-anchor="end" font-size="11" fill="#5A2222">насос сломался,</text>
+    <text x="475" y="200" text-anchor="end" font-size="11" fill="#5A2222">датчик молчит,</text>
+    <text x="475" y="214" text-anchor="end" font-size="11" fill="#5A2222">котёл «сварился»</text>
+    <text x="270" y="305" text-anchor="middle" font-size="12" fill="#5A2222" font-style="italic">Аварийный датчик может «отсидеться молча» 2–5 лет.</text>
+    <text x="270" y="322" text-anchor="middle" font-size="12" fill="#5A2222" font-style="italic">При первом же сбое он должен сработать — и не сработает.</text>
+  </g>
+
+  <!-- С самодиагностикой -->
+  <g transform="translate(620,100)">
+    <rect x="0" y="0" width="540" height="340" rx="14" fill="#E8F4E8" stroke="#A6D0A6" stroke-width="1.5"/>
+    <text x="270" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#2E7D32">С самодиагностикой (Комфорт+)</text>
+    <line x1="40" y1="200" x2="500" y2="200" stroke="#1F4E1F" stroke-width="2"/>
+    <line x1="40" y1="195" x2="40" y2="205" stroke="#1F4E1F" stroke-width="2"/>
+    <line x1="500" y1="195" x2="500" y2="205" stroke="#1F4E1F" stroke-width="2"/>
+    <text x="40" y="225" text-anchor="middle" font-size="11" fill="#1F4E1F">установка</text>
+    <text x="500" y="225" text-anchor="middle" font-size="11" fill="#1F4E1F">5 лет спустя</text>
+    <!-- ежедневная проверка -->
+    <g>
+      <circle cx="40" cy="200" r="10" fill="#fff" stroke="#2E7D32" stroke-width="2"/>
+      <circle cx="100" cy="200" r="10" fill="#fff" stroke="#2E7D32" stroke-width="2"/>
+      <circle cx="160" cy="200" r="10" fill="#fff" stroke="#2E7D32" stroke-width="2"/>
+      <circle cx="220" cy="200" r="10" fill="#fff" stroke="#2E7D32" stroke-width="2"/>
+      <circle cx="280" cy="200" r="10" fill="#fff" stroke="#A02020" stroke-width="2"/>
+      <text x="280" y="174" text-anchor="middle" font-size="11" font-weight="700" fill="#A02020">тревога!</text>
+      <text x="280" y="245" text-anchor="middle" font-size="9" fill="#1F4E1F">проверка</text>
+      <text x="280" y="258" text-anchor="middle" font-size="9" fill="#1F4E1F">не пройдена</text>
+      <circle cx="340" cy="200" r="10" fill="#fff" stroke="#2E7D32" stroke-width="2"/>
+      <circle cx="400" cy="200" r="10" fill="#fff" stroke="#2E7D32" stroke-width="2"/>
+      <circle cx="460" cy="200" r="10" fill="#fff" stroke="#2E7D32" stroke-width="2"/>
+    </g>
+    <text x="40" y="174" text-anchor="middle" font-size="9" fill="#1F4E1F">сутки</text>
+    <text x="100" y="174" text-anchor="middle" font-size="9" fill="#1F4E1F">сутки</text>
+    <text x="160" y="174" text-anchor="middle" font-size="9" fill="#1F4E1F">сутки</text>
+    <text x="220" y="174" text-anchor="middle" font-size="9" fill="#1F4E1F">сутки</text>
+    <text x="340" y="174" text-anchor="middle" font-size="9" fill="#1F4E1F">после замены</text>
+    <text x="270" y="305" text-anchor="middle" font-size="12" fill="#1F4E1F" font-style="italic">ПЛК ловит «мёртвый» датчик за сутки до того, как он понадобится.</text>
+    <text x="270" y="322" text-anchor="middle" font-size="12" fill="#1F4E1F" font-style="italic">Авария до неё не дойдёт.</text>
+  </g>
+
+  <text x="600" y="490" text-anchor="middle" font-size="11" fill="#6B7A93">Подпись: Сравнение поведения аварийного датчика уровня без и с функцией самодиагностики</text>
+</svg>
+
+  <div class="cap">Рис. 3. Поведение аварийного датчика уровня без и с самодиагностикой</div>
+</div>
+
+<p>В Комфорт+ датчик раз в сутки проводит внутреннюю проверку: «я живой? сигнал в ПЛК — да». Если проверка не проходит, ПЛК выдаёт тревогу — задолго до того, как датчик понадобится по-настоящему.</p>
+</section>
+
+<section id="deaerator">
+<h2>Деаэратор — почему без него нельзя</h2>
+<p class="lede">Деаэратор удаляет из питательной воды растворённые газы — кислород и углекислоту — и одновременно подогревает её до ≈ 104 °C. Без деаэрации котёл и питательная линия начинают корродировать с первых месяцев работы.</p>
+
+<div class="fig">
+  <svg viewBox="0 0 1200 720" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Arial, sans-serif">
+  <defs>
+    <linearGradient id="tank" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D4E0F1"/><stop offset="50%" stop-color="#F0F4FB"/><stop offset="100%" stop-color="#D4E0F1"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#9DBDE6"/><stop offset="100%" stop-color="#5E84BD"/>
+    </linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <polygon points="0,0 10,5 0,10" fill="#27518F"/>
+    </marker>
+    <marker id="arr2" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <polygon points="0,0 10,5 0,10" fill="#C03A3A"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="720" fill="#FAFBFD"/>
+  <text x="600" y="42" text-anchor="middle" font-size="26" font-weight="700" fill="#1F3357">Деаэратор атмосферный — принцип работы</text>
+  <text x="600" y="68" text-anchor="middle" font-size="14" fill="#5A6B85">Удаление кислорода и углекислого газа из питательной воды + аккумуляция запаса</text>
+
+  <!-- Деаэрационная колонка сверху -->
+  <g>
+    <!-- колонка -->
+    <rect x="450" y="100" width="180" height="220" rx="10" fill="url(#tank)" stroke="#7A98C7" stroke-width="2"/>
+    <!-- тарелки -->
+    <line x1="465" y1="150" x2="615" y2="150" stroke="#7A98C7" stroke-width="1.5"/>
+    <line x1="465" y1="180" x2="615" y2="180" stroke="#7A98C7" stroke-width="1.5"/>
+    <line x1="465" y1="210" x2="615" y2="210" stroke="#7A98C7" stroke-width="1.5"/>
+    <line x1="465" y1="240" x2="615" y2="240" stroke="#7A98C7" stroke-width="1.5"/>
+    <line x1="465" y1="270" x2="615" y2="270" stroke="#7A98C7" stroke-width="1.5"/>
+    <!-- капли -->
+    <circle cx="490" cy="165" r="2" fill="#3A6BAA"/>
+    <circle cx="520" cy="195" r="2" fill="#3A6BAA"/>
+    <circle cx="560" cy="225" r="2" fill="#3A6BAA"/>
+    <circle cx="500" cy="255" r="2" fill="#3A6BAA"/>
+    <circle cx="585" cy="165" r="2" fill="#3A6BAA"/>
+    <circle cx="540" cy="285" r="2" fill="#3A6BAA"/>
+    <text x="540" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#1F3357">Колонка</text>
+    <text x="540" y="115" text-anchor="middle" font-size="11" fill="#5A6B85">~104 °C, 1,2 ата</text>
+
+    <!-- бак -->
+    <rect x="200" y="340" width="680" height="170" rx="14" fill="url(#tank)" stroke="#7A98C7" stroke-width="2"/>
+    <rect x="210" y="430" width="660" height="75" rx="8" fill="url(#water)" opacity="0.85"/>
+    <text x="540" y="475" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Аккумуляторный бак деаэрированной воды (~30–60 мин запаса)</text>
+    <text x="540" y="362" text-anchor="middle" font-size="13" font-weight="700" fill="#1F3357">~104 °C</text>
+
+    <!-- соединение -->
+    <rect x="535" y="320" width="10" height="20" fill="#7A98C7"/>
+  </g>
+
+  <!-- Стрелки и подписи входов/выходов -->
+  <!-- Вход исходной воды -->
+  <line x1="120" y1="180" x2="450" y2="180" stroke="#27518F" stroke-width="2.5" marker-end="url(#ar)"/>
+  <text x="285" y="170" text-anchor="middle" font-size="13" fill="#1F3357">Подпиточная вода после ХВО (~25 °C)</text>
+
+  <!-- Вход конденсата -->
+  <line x1="120" y1="240" x2="450" y2="240" stroke="#27518F" stroke-width="2.5" marker-end="url(#ar)"/>
+  <text x="285" y="230" text-anchor="middle" font-size="13" fill="#1F3357">Возвратный конденсат (~80–90 °C)</text>
+
+  <!-- Греющий пар + flash-пар из FV -->
+  <line x1="1080" y1="240" x2="630" y2="240" stroke="#C03A3A" stroke-width="2.5" marker-end="url(#arr2)"/>
+  <text x="855" y="230" text-anchor="middle" font-size="13" font-weight="700" fill="#C03A3A">Греющий пар + flash-пар от FV</text>
+
+  <!-- Выпар (газы) -->
+  <line x1="540" y1="100" x2="540" y2="40" stroke="#888" stroke-width="2.5" marker-end="url(#ar)"/>
+  <text x="600" y="60" font-size="13" fill="#444">Выпар: O₂, CO₂, NH₃ — в атмосферу</text>
+
+  <!-- Выход питательной воды на котёл -->
+  <line x1="880" y1="470" x2="1080" y2="470" stroke="#27518F" stroke-width="3" marker-end="url(#ar)"/>
+  <text x="980" y="460" text-anchor="middle" font-size="13" font-weight="700" fill="#1F3357">На питательный насос → котёл</text>
+
+  <!-- Подписи зачем -->
+  <g transform="translate(60,540)">
+    <rect x="0" y="0" width="1080" height="150" rx="10" fill="#fff" stroke="#C7D3E6"/>
+    <text x="20" y="28" font-size="15" font-weight="700" fill="#1F3357">Что даёт деаэратор</text>
+    <text x="20" y="56" font-size="13" fill="#324A6B">• Удаляет растворённый O₂ до 20–50 мкг/л — это останавливает кислородную коррозию экономайзера, дымогарных труб и питательной линии.</text>
+    <text x="20" y="80" font-size="13" fill="#324A6B">• Удаляет CO₂ — снижает агрессивность конденсата, защищает паропроводы от углекислотной коррозии.</text>
+    <text x="20" y="104" font-size="13" fill="#324A6B">• Подогревает воду до ~104 °C — экономит газ на котле (на каждые 6 °C роста температуры питательной воды ≈ 1 % экономии топлива).</text>
+    <text x="20" y="128" font-size="13" fill="#324A6B">• Аккумулирует запас деаэрированной воды (30–60 мин расхода) — питательный насос всегда подаёт горячую и стабильную воду.</text>
+  </g>
+  <text x="600" y="710" text-anchor="middle" font-size="11" fill="#6B7A93">Подпись: Схема атмосферного деаэратора с указанием потоков воды, пара и удаляемых газов</text>
+</svg>
+
+  <div class="cap">Рис. 4. Схема атмосферного деаэратора с указанием потоков воды, пара и удаляемых газов</div>
+</div>
+
+<h3>Как работает</h3>
+<p>Подпиточная вода после ХВО и возвратный конденсат подаются в верхнюю часть колонки и стекают тонкими струями по тарелкам. Снизу поднимается греющий пар (часть его — flash-пар от сепаратора продувок FV). Газы «выдуваются» из воды и уходят с выпаром в атмосферу. Деаэрированная вода накапливается в аккумуляторном баке.</p>
+
+<h3>Что даёт заказчику</h3>
+<div class="kpi">
+  <div><b>O₂ ≤ 50 мкг/л</b><span>остаточный кислород после деаэрации</span></div>
+  <div><b>+1 % топлива</b><span>экономия на каждые 6 °C роста t° питательной воды</span></div>
+  <div><b>30–60 мин</b><span>запас воды в баке деаэратора</span></div>
+  <div><b>×3–5</b><span>увеличение ресурса дымогарных труб и экономайзера</span></div>
+</div>
+
+<ul class="tick">
+  <li>Останавливает кислородную коррозию экономайзера, дымогарных труб, питательной линии.</li>
+  <li>Удаляет CO₂ — снижает агрессивность конденсата, защищает паропроводы.</li>
+  <li>Подогревает воду — экономит газ на котле (на каждые 6 °C роста ≈ 1 % топлива).</li>
+  <li>Аккумулирует запас воды, демпфирует скачки расхода и обеспечивает стабильную работу питательного насоса.</li>
+</ul>
+</section>
+
+<section id="fv">
+<h2>FV — сепаратор продувок (Flash Vessel)</h2>
+<p class="lede">Любой паровой котёл регулярно сбрасывает часть котловой воды — это продувка. Сброс идёт под давлением 6–13 бар при температуре 170–195 °C. Сливать его напрямую в канализацию нельзя: опасно для людей, разрушает трубопроводы, нарушает санитарные нормы (СНиП допускает сброс при t ≤ 40 °C). FV — это вертикальный сосуд под давлением, в который заводится верхняя (непрерывная) продувка котла.</p>
+
+<div class="fig">
+  <svg viewBox="0 0 1200 720" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Arial, sans-serif">
+  <defs>
+    <linearGradient id="tankFV" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D4E0F1"/><stop offset="50%" stop-color="#F0F4FB"/><stop offset="100%" stop-color="#D4E0F1"/>
+    </linearGradient>
+    <linearGradient id="hot" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#FFD09A"/><stop offset="100%" stop-color="#E8843A"/>
+    </linearGradient>
+    <marker id="arF" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <polygon points="0,0 10,5 0,10" fill="#27518F"/>
+    </marker>
+    <marker id="arS" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <polygon points="0,0 10,5 0,10" fill="#C03A3A"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="720" fill="#FAFBFD"/>
+  <text x="600" y="42" text-anchor="middle" font-size="26" font-weight="700" fill="#1F3357">FV — Сепаратор продувок (Flash Vessel)</text>
+  <text x="600" y="68" text-anchor="middle" font-size="14" fill="#5A6B85">Утилизация тепла верхней (непрерывной) продувки парового котла</text>
+
+  <!-- Котёл слева -->
+  <g>
+    <rect x="60" y="180" width="200" height="260" rx="14" fill="#E8EEF7" stroke="#7A98C7" stroke-width="2"/>
+    <rect x="60" y="180" width="200" height="40" rx="14" fill="#27518F"/>
+    <text x="160" y="208" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Паровой котёл</text>
+    <text x="160" y="450" text-anchor="middle" font-size="12" fill="#5A6B85">10–13 бар, 180–195 °C</text>
+    <!-- горячая вода -->
+    <rect x="72" y="290" width="176" height="140" rx="6" fill="#9DBDE6"/>
+    <text x="160" y="370" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">котловая вода</text>
+  </g>
+
+  <!-- Стрелка верхней продувки -->
+  <line x1="260" y1="310" x2="430" y2="310" stroke="#C03A3A" stroke-width="3" marker-end="url(#arS)"/>
+  <text x="345" y="300" text-anchor="middle" font-size="13" font-weight="700" fill="#C03A3A">Верхняя продувка (TDS)</text>
+  <!-- регулирующий клапан -->
+  <g transform="translate(340,290)">
+    <polygon points="0,20 20,0 20,40" fill="#fff" stroke="#1F3357" stroke-width="1.5"/>
+    <polygon points="40,0 20,20 40,40" fill="#fff" stroke="#1F3357" stroke-width="1.5"/>
+    <line x1="20" y1="0" x2="20" y2="-12" stroke="#1F3357" stroke-width="1.5"/>
+    <text x="20" y="-18" text-anchor="middle" font-size="10" fill="#1F3357">клапан</text>
+  </g>
+
+  <!-- FV сосуд по центру -->
+  <g>
+    <rect x="450" y="160" width="160" height="380" rx="80" fill="url(#tankFV)" stroke="#7A98C7" stroke-width="2"/>
+    <ellipse cx="530" cy="160" rx="80" ry="20" fill="#C7D3E6" stroke="#7A98C7" stroke-width="2"/>
+    <ellipse cx="530" cy="540" rx="80" ry="20" fill="#C7D3E6" stroke="#7A98C7" stroke-width="2"/>
+    <!-- пар -->
+    <g opacity="0.8">
+      <circle cx="500" cy="220" r="6" fill="#fff"/>
+      <circle cx="540" cy="240" r="8" fill="#fff"/>
+      <circle cx="520" cy="200" r="5" fill="#fff"/>
+      <circle cx="555" cy="215" r="6" fill="#fff"/>
+    </g>
+    <!-- горячая вода внизу -->
+    <rect x="455" y="380" width="150" height="160" rx="6" fill="url(#hot)" opacity="0.55"/>
+    <text x="530" y="320" text-anchor="middle" font-size="14" font-weight="700" fill="#1F3357">FV</text>
+    <text x="530" y="340" text-anchor="middle" font-size="11" fill="#5A6B85">0,5–1,0 бар</text>
+    <text x="530" y="460" text-anchor="middle" font-size="11" font-weight="700" fill="#5A2222">конденсат ≈110 °C</text>
+  </g>
+
+  <!-- Стрелка пара на деаэратор -->
+  <line x1="530" y1="160" x2="530" y2="100" stroke="#C03A3A" stroke-width="3"/>
+  <polyline points="530,100 530,100" stroke="#C03A3A" stroke-width="3"/>
+  <line x1="530" y1="100" x2="900" y2="100" stroke="#C03A3A" stroke-width="3" marker-end="url(#arS)"/>
+  <text x="715" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#C03A3A">Вторичный пар (flash) → в деаэратор (13–15 % массы)</text>
+
+  <!-- Деаэратор справа -->
+  <g>
+    <rect x="900" y="120" width="220" height="180" rx="14" fill="#E8EEF7" stroke="#7A98C7" stroke-width="2"/>
+    <text x="1010" y="148" text-anchor="middle" font-size="14" font-weight="700" fill="#1F3357">Деаэратор</text>
+    <text x="1010" y="170" text-anchor="middle" font-size="12" fill="#5A6B85">подогрев питательной</text>
+    <text x="1010" y="186" text-anchor="middle" font-size="12" fill="#5A6B85">воды + удаление O₂, CO₂</text>
+  </g>
+
+  <!-- Стрелка горячей воды в BDV -->
+  <line x1="610" y1="490" x2="900" y2="490" stroke="#27518F" stroke-width="3" marker-end="url(#arF)"/>
+  <text x="755" y="480" text-anchor="middle" font-size="13" font-weight="700" fill="#27518F">Горячий конденсат → BDV</text>
+
+  <!-- BDV справа внизу (контурно) -->
+  <g>
+    <rect x="900" y="440" width="220" height="120" rx="14" fill="#E8EEF7" stroke="#7A98C7" stroke-width="2"/>
+    <text x="1010" y="468" text-anchor="middle" font-size="14" font-weight="700" fill="#1F3357">BDV</text>
+    <text x="1010" y="488" text-anchor="middle" font-size="11" fill="#5A6B85">бак охлаждения стоков</text>
+    <text x="1010" y="504" text-anchor="middle" font-size="11" fill="#5A6B85">≤ 40 °C на дренаж</text>
+  </g>
+
+  <!-- Пояснения -->
+  <g transform="translate(60,580)">
+    <rect x="0" y="0" width="1080" height="110" rx="10" fill="#fff" stroke="#C7D3E6"/>
+    <text x="20" y="28" font-size="15" font-weight="700" fill="#1F3357">Что происходит внутри FV</text>
+    <text x="20" y="56" font-size="13" fill="#324A6B">1. Котловая вода под 10–13 бар поступает через регулирующий клапан в сосуд под давлением 0,5–1,0 бар.</text>
+    <text x="20" y="80" font-size="13" fill="#324A6B">2. Из-за резкого сброса давления 13–15 % воды мгновенно вскипает — образуется вторичный (flash) пар.</text>
+    <text x="20" y="104" font-size="13" fill="#324A6B">3. Flash-пар уходит в деаэратор и греет питательную воду. Остаток (горячий конденсат ≈110 °C) сливается в BDV.</text>
+  </g>
+  <text x="600" y="710" text-anchor="middle" font-size="11" fill="#6B7A93">Подпись: Принципиальная схема сепаратора непрерывной продувки FV с возвратом тепла в цикл котла</text>
+</svg>
+
+  <div class="cap">Рис. 5. Принципиальная схема сепаратора непрерывной продувки FV с возвратом тепла в цикл котла</div>
+</div>
+
+<h3>Принцип работы</h3>
+<ol>
+  <li>Котловая вода под 10–13 бар поступает через регулирующий клапан в сосуд под давлением 0,5–1,0 бар.</li>
+  <li>Из-за резкого сброса давления 13–15 % воды мгновенно вскипает — образуется вторичный (flash) пар.</li>
+  <li>Flash-пар уходит в деаэратор: подогревает питательную воду и удаляет кислород.</li>
+  <li>Остаток (горячий конденсат ≈ 110 °C) сливается в BDV на охлаждение.</li>
+</ol>
+
+<h3>Технический и финансовый эффект</h3>
+<div class="kpi">
+  <div><b>13–15 %</b><span>массы продувочной воды возвращается во вторичном паре</span></div>
+  <div><b>1–3 %</b><span>годовой экономии газа</span></div>
+  <div><b>5–10 %</b><span>снижение затрат на ХВО и реагенты</span></div>
+  <div><b>1–2 сезона</b><span>срок окупаемости FV</span></div>
+</div>
+</section>
+
+<section id="bdv">
+<h2>BDV — бак охлаждения стоков (Blow Down Vessel)</h2>
+<p class="lede">Горизонтальный сосуд, в который собираются все горячие стоки котельной: нижняя (периодическая) продувка котлов, сливы с FV, конденсат с предохранительных клапанов. Внутри BDV в стоки впрыскивается холодная вода — температура сброса падает до 40 °C и ниже. Только после этого вода уходит в канализацию.</p>
+
+<div class="fig">
+  <svg viewBox="0 0 1200 720" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bdv" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#D4E0F1"/><stop offset="50%" stop-color="#F0F4FB"/><stop offset="100%" stop-color="#D4E0F1"/>
+    </linearGradient>
+    <linearGradient id="hotw" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#FFB78A"/><stop offset="100%" stop-color="#D45A1E"/>
+    </linearGradient>
+    <linearGradient id="coldw" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#A7D3F0"/><stop offset="100%" stop-color="#3F86C5"/>
+    </linearGradient>
+    <marker id="arBl" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <polygon points="0,0 10,5 0,10" fill="#27518F"/>
+    </marker>
+    <marker id="arR" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <polygon points="0,0 10,5 0,10" fill="#C03A3A"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="720" fill="#FAFBFD"/>
+  <text x="600" y="42" text-anchor="middle" font-size="26" font-weight="700" fill="#1F3357">BDV — Бак охлаждения стоков (Blow Down Vessel)</text>
+  <text x="600" y="68" text-anchor="middle" font-size="14" fill="#5A6B85">Безопасный сброс нижней продувки, сливов с FV и предохранительных клапанов</text>
+
+  <!-- Источники стоков (3 котла) -->
+  <g>
+    <rect x="50" y="130" width="130" height="80" rx="8" fill="#E8EEF7" stroke="#7A98C7"/>
+    <text x="115" y="158" text-anchor="middle" font-size="13" font-weight="700" fill="#1F3357">Котёл №1</text>
+    <text x="115" y="180" text-anchor="middle" font-size="11" fill="#5A6B85">нижняя продувка</text>
+    <text x="115" y="196" text-anchor="middle" font-size="11" fill="#5A6B85">180 °C</text>
+
+    <rect x="50" y="240" width="130" height="80" rx="8" fill="#E8EEF7" stroke="#7A98C7"/>
+    <text x="115" y="268" text-anchor="middle" font-size="13" font-weight="700" fill="#1F3357">Котёл №2</text>
+    <text x="115" y="290" text-anchor="middle" font-size="11" fill="#5A6B85">нижняя продувка</text>
+    <text x="115" y="306" text-anchor="middle" font-size="11" fill="#5A6B85">180 °C</text>
+
+    <rect x="50" y="350" width="130" height="80" rx="8" fill="#E8EEF7" stroke="#7A98C7"/>
+    <text x="115" y="378" text-anchor="middle" font-size="13" font-weight="700" fill="#1F3357">FV-сепаратор</text>
+    <text x="115" y="400" text-anchor="middle" font-size="11" fill="#5A6B85">конденсат</text>
+    <text x="115" y="416" text-anchor="middle" font-size="11" fill="#5A6B85">110 °C</text>
+
+    <rect x="50" y="460" width="130" height="80" rx="8" fill="#E8EEF7" stroke="#7A98C7"/>
+    <text x="115" y="488" text-anchor="middle" font-size="13" font-weight="700" fill="#1F3357">ПК / сливы</text>
+    <text x="115" y="510" text-anchor="middle" font-size="11" fill="#5A6B85">предохранитель,</text>
+    <text x="115" y="526" text-anchor="middle" font-size="11" fill="#5A6B85">срыв вакуума</text>
+  </g>
+
+  <!-- Стрелки к BDV -->
+  <line x1="180" y1="170" x2="430" y2="280" stroke="#C03A3A" stroke-width="2.5" marker-end="url(#arR)"/>
+  <line x1="180" y1="280" x2="430" y2="310" stroke="#C03A3A" stroke-width="2.5" marker-end="url(#arR)"/>
+  <line x1="180" y1="390" x2="430" y2="330" stroke="#C03A3A" stroke-width="2.5" marker-end="url(#arR)"/>
+  <line x1="180" y1="500" x2="430" y2="360" stroke="#C03A3A" stroke-width="2.5" marker-end="url(#arR)"/>
+
+  <!-- BDV -->
+  <g>
+    <rect x="440" y="200" width="380" height="240" rx="100" fill="url(#bdv)" stroke="#7A98C7" stroke-width="2.5"/>
+    <ellipse cx="440" cy="320" rx="20" ry="120" fill="#C7D3E6" stroke="#7A98C7" stroke-width="2.5"/>
+    <ellipse cx="820" cy="320" rx="20" ry="120" fill="#C7D3E6" stroke="#7A98C7" stroke-width="2.5"/>
+    <!-- горячий поток слева, остывает -->
+    <rect x="460" y="280" width="160" height="120" rx="6" fill="url(#hotw)" opacity="0.6"/>
+    <rect x="620" y="280" width="180" height="120" rx="6" fill="url(#coldw)" opacity="0.6"/>
+    <text x="630" y="240" text-anchor="middle" font-size="16" font-weight="700" fill="#1F3357">BDV — Бак охлаждения стоков</text>
+    <text x="540" y="343" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">горячая смесь</text>
+    <text x="710" y="343" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">≤ 40 °C</text>
+    <!-- датчик T -->
+    <circle cx="780" cy="320" r="14" fill="#fff" stroke="#C03A3A" stroke-width="2"/>
+    <text x="780" y="324" text-anchor="middle" font-size="11" font-weight="700" fill="#C03A3A">T°</text>
+  </g>
+
+  <!-- Подача холодной воды -->
+  <line x1="540" y1="120" x2="540" y2="280" stroke="#3F86C5" stroke-width="3" marker-end="url(#arBl)"/>
+  <g transform="translate(530,170)">
+    <polygon points="0,0 20,-10 20,10" fill="#fff" stroke="#1F3357" stroke-width="1.5"/>
+    <polygon points="40,-10 20,0 40,10" fill="#fff" stroke="#1F3357" stroke-width="1.5"/>
+    <line x1="20" y1="-10" x2="20" y2="-22" stroke="#1F3357" stroke-width="1.5"/>
+    <text x="48" y="4" font-size="11" fill="#1F3357">клапан подачи</text>
+    <text x="48" y="18" font-size="11" fill="#1F3357">холодной воды</text>
+  </g>
+  <text x="640" y="135" font-size="13" font-weight="700" fill="#3F86C5">Подача холодной воды (по сигналу датчика T°)</text>
+
+  <!-- Выход в канализацию -->
+  <line x1="820" y1="380" x2="1100" y2="380" stroke="#27518F" stroke-width="3.5" marker-end="url(#arBl)"/>
+  <text x="960" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#27518F">в канализацию самотёком, ≤ 40 °C</text>
+  <text x="960" y="400" text-anchor="middle" font-size="11" fill="#5A6B85">соответствует СНиП и санитарным нормам</text>
+
+  <!-- Газы (пар), сапун в атмосферу -->
+  <line x1="630" y1="200" x2="630" y2="150" stroke="#888" stroke-width="2" marker-end="url(#arBl)"/>
+  <text x="690" y="160" font-size="12" fill="#444">вторичный пар → в атмосферу</text>
+
+  <!-- Пояснения -->
+  <g transform="translate(60,560)">
+    <rect x="0" y="0" width="1080" height="130" rx="10" fill="#fff" stroke="#C7D3E6"/>
+    <text x="20" y="28" font-size="15" font-weight="700" fill="#1F3357">Принцип работы BDV</text>
+    <text x="20" y="56" font-size="13" fill="#324A6B">1. Все горячие стоки котельной поступают в один бак — один BDV обслуживает всю котельную.</text>
+    <text x="20" y="80" font-size="13" fill="#324A6B">2. Датчик температуры даёт команду на открытие клапана подачи холодной воды; происходит смешение.</text>
+    <text x="20" y="104" font-size="13" fill="#324A6B">3. Охлаждённый сток (≤ 40 °C) самотёком уходит в дренаж — без давления, без вскипания, без термоудара.</text>
+    <text x="20" y="124" font-size="12" font-style="italic" fill="#5A6B85">Без BDV сдать котельную в эксплуатацию невозможно (ФНП ОРПД и СНиП требуют t ≤ 40 °C).</text>
+  </g>
+  <text x="600" y="710" text-anchor="middle" font-size="11" fill="#6B7A93">Подпись: Конструктивная схема бака охлаждения стоков BDV с подачей охлаждающей воды и выводом в канализацию</text>
+</svg>
+
+  <div class="cap">Рис. 6. Конструктивная схема бака охлаждения стоков BDV с подачей охлаждающей воды и выводом в канализацию</div>
+</div>
+
+<h3>Принцип работы</h3>
+<ol>
+  <li>В корпус поступают стоки от всех котлов одновременно — один BDV обслуживает всю котельную.</li>
+  <li>Срабатывает датчик температуры — открывается клапан подачи холодной воды.</li>
+  <li>Происходит смешение, температура опускается до ≤ 40 °C.</li>
+  <li>Охлаждённый сток самотёком уходит в дренаж — без давления и без вскипания.</li>
+</ol>
+
+<div class="warn"><b>Без BDV котельную нельзя сдать в эксплуатацию.</b> ФНП ОРПД (Ростехнадзор) и СНиП требуют t стока ≤ 40 °C. Это не «опция», это обязательное оборудование.</div>
+
+<h3>Что даёт заказчику</h3>
+<ul class="tick">
+  <li>Безопасность персонала — исключён выброс пара и кипятка в дренаж.</li>
+  <li>Защита канализации — чугун и пластик не выдерживают 180 °C; BDV спасает сеть от разрушения.</li>
+  <li>Соответствие нормам Ростехнадзора и санитарных правил.</li>
+  <li>Один аппарат принимает стоки от нескольких котлов — компактная и дешёвая обвязка.</li>
+</ul>
+</section>
+
+<section id="obvyazka">
+<h2>Как FV + BDV + деаэратор работают вместе</h2>
+<p>FV отвечает за <b>возврат тепла</b> из верхней продувки обратно в цикл (через деаэратор). BDV отвечает за <b>безопасный сброс</b> того, что не вернулось — нижней продувки, остатков с FV, сливов с предохранителей. Деаэратор связывает всё это в одну энергетически замкнутую схему, плюс готовит воду для котла.</p>
+
+<div class="fig">
+  <svg viewBox="0 0 1400 760" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Arial, sans-serif">
+  <defs>
+    <linearGradient id="kotelG" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#E8EEF7"/><stop offset="100%" stop-color="#BCC9DF"/></linearGradient>
+    <linearGradient id="hvoG" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#E7F1E7"/><stop offset="100%" stop-color="#A6D0A6"/></linearGradient>
+    <linearGradient id="deaG" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#FBEFE2"/><stop offset="100%" stop-color="#E5B27A"/></linearGradient>
+    <marker id="aw" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <polygon points="0,0 10,5 0,10" fill="#27518F"/>
+    </marker>
+    <marker id="as" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <polygon points="0,0 10,5 0,10" fill="#C03A3A"/>
+    </marker>
+    <marker id="ag" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <polygon points="0,0 10,5 0,10" fill="#2E7D32"/>
+    </marker>
+  </defs>
+  <rect width="1400" height="760" fill="#FAFBFD"/>
+  <text x="700" y="40" text-anchor="middle" font-size="26" font-weight="700" fill="#1F3357">Принципиальная схема паровой котельной</text>
+  <text x="700" y="64" text-anchor="middle" font-size="14" fill="#5A6B85">Котёл + деаэратор + FV + BDV + ХВО — как всё связано в одну систему</text>
+
+  <!-- ХВО -->
+  <g>
+    <rect x="40" y="120" width="200" height="100" rx="10" fill="url(#hvoG)" stroke="#7A8F7A"/>
+    <text x="140" y="148" text-anchor="middle" font-size="14" font-weight="700" fill="#1F3357">ХВО</text>
+    <text x="140" y="170" text-anchor="middle" font-size="12" fill="#3A4F3A">умягчение, обратный</text>
+    <text x="140" y="186" text-anchor="middle" font-size="12" fill="#3A4F3A">осмос, дозирование</text>
+    <text x="140" y="206" text-anchor="middle" font-size="11" fill="#5A6B85">подпиточная вода 25 °C</text>
+  </g>
+
+  <!-- Деаэратор -->
+  <g>
+    <rect x="320" y="100" width="240" height="160" rx="14" fill="url(#deaG)" stroke="#C07A3A"/>
+    <text x="440" y="130" text-anchor="middle" font-size="15" font-weight="700" fill="#3B2410">Деаэратор</text>
+    <text x="440" y="152" text-anchor="middle" font-size="12" fill="#5A3A18">удаление O₂, CO₂</text>
+    <text x="440" y="170" text-anchor="middle" font-size="12" fill="#5A3A18">подогрев до 104 °C</text>
+    <text x="440" y="195" text-anchor="middle" font-size="11" fill="#7A4D20">+ аккумуляторный бак</text>
+    <text x="440" y="230" text-anchor="middle" font-size="11" fill="#5A6B85">сюда возвращается конденсат</text>
+  </g>
+
+  <!-- Питательный насос -->
+  <g transform="translate(620,160)">
+    <circle cx="40" cy="40" r="36" fill="#fff" stroke="#7A98C7" stroke-width="2"/>
+    <polygon points="20,40 60,20 60,60" fill="#27518F"/>
+    <text x="40" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#1F3357">Питательный</text>
+    <text x="40" y="116" text-anchor="middle" font-size="12" font-weight="700" fill="#1F3357">насос</text>
+  </g>
+
+  <!-- Модуляционный клапан (опция) -->
+  <g transform="translate(780,180)">
+    <polygon points="0,20 20,0 20,40" fill="#fff" stroke="#1F3357" stroke-width="1.5"/>
+    <polygon points="40,0 20,20 40,40" fill="#fff" stroke="#1F3357" stroke-width="1.5"/>
+    <circle cx="20" cy="-8" r="8" fill="#fff" stroke="#1F3357"/>
+    <text x="20" y="-3" text-anchor="middle" font-size="9" font-weight="700" fill="#1F3357">М</text>
+    <text x="20" y="-22" text-anchor="middle" font-size="10" fill="#1F3357">эл/привод</text>
+    <text x="20" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#1F3357">мод. клапан</text>
+  </g>
+
+  <!-- Котёл -->
+  <g>
+    <rect x="870" y="100" width="280" height="240" rx="14" fill="url(#kotelG)" stroke="#27518F" stroke-width="2"/>
+    <rect x="870" y="100" width="280" height="44" rx="14" fill="#27518F"/>
+    <text x="1010" y="130" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Паровой котёл</text>
+    <!-- горелка -->
+    <rect x="900" y="270" width="80" height="50" rx="6" fill="#FFD09A" stroke="#C07A3A"/>
+    <text x="940" y="300" text-anchor="middle" font-size="11" font-weight="700" fill="#5A3A18">горелка</text>
+    <!-- вода/пар -->
+    <rect x="990" y="190" width="150" height="100" fill="#9DBDE6" opacity="0.7"/>
+    <text x="1065" y="245" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">10–13 бар, 195 °C</text>
+    <!-- датчики уровня -->
+    <circle cx="990" cy="180" r="5" fill="#C03A3A"/>
+    <circle cx="990" cy="220" r="5" fill="#27518F"/>
+    <circle cx="990" cy="260" r="5" fill="#27518F"/>
+    <circle cx="990" cy="290" r="5" fill="#C03A3A"/>
+    <text x="975" y="180" text-anchor="end" font-size="9" fill="#C03A3A">Hmax</text>
+    <text x="975" y="220" text-anchor="end" font-size="9" fill="#27518F">Hраб↑</text>
+    <text x="975" y="260" text-anchor="end" font-size="9" fill="#27518F">Hраб↓</text>
+    <text x="975" y="290" text-anchor="end" font-size="9" fill="#C03A3A">Hmin</text>
+    <!-- ГПЗ -->
+    <g transform="translate(1140,150)">
+      <rect x="0" y="0" width="20" height="40" fill="#fff" stroke="#1F3357" stroke-width="1.5"/>
+      <line x1="10" y1="-10" x2="10" y2="0" stroke="#1F3357" stroke-width="1.5"/>
+      <text x="-2" y="-12" font-size="10" fill="#1F3357">ГПЗ</text>
+    </g>
+  </g>
+
+  <!-- ШУ Шкаф управления -->
+  <g>
+    <rect x="1190" y="120" width="170" height="120" rx="10" fill="#FFEFD2" stroke="#C07A3A"/>
+    <text x="1275" y="148" text-anchor="middle" font-size="13" font-weight="700" fill="#3B2410">Шкаф управления</text>
+    <text x="1275" y="170" text-anchor="middle" font-size="11" fill="#5A3A18">ПЛК / ПР200 / реле</text>
+    <text x="1275" y="200" text-anchor="middle" font-size="10" fill="#5A3A18">(зависит от комплектации)</text>
+  </g>
+
+  <!-- FV -->
+  <g>
+    <rect x="870" y="420" width="120" height="200" rx="60" fill="url(#kotelG)" stroke="#7A98C7"/>
+    <text x="930" y="455" text-anchor="middle" font-size="14" font-weight="700" fill="#1F3357">FV</text>
+    <text x="930" y="475" text-anchor="middle" font-size="10" fill="#5A6B85">сепаратор</text>
+    <text x="930" y="491" text-anchor="middle" font-size="10" fill="#5A6B85">продувок</text>
+    <text x="930" y="640" text-anchor="middle" font-size="10" fill="#5A6B85">0,5–1 бар</text>
+  </g>
+
+  <!-- BDV -->
+  <g>
+    <rect x="430" y="500" width="320" height="140" rx="60" fill="url(#kotelG)" stroke="#7A98C7"/>
+    <text x="590" y="540" text-anchor="middle" font-size="14" font-weight="700" fill="#1F3357">BDV — бак охлаждения стоков</text>
+    <text x="590" y="560" text-anchor="middle" font-size="11" fill="#5A6B85">≤ 40 °C на дренаж</text>
+    <circle cx="700" cy="570" r="12" fill="#fff" stroke="#C03A3A" stroke-width="2"/>
+    <text x="700" y="574" text-anchor="middle" font-size="10" font-weight="700" fill="#C03A3A">T°</text>
+  </g>
+
+  <!-- Канализация -->
+  <g>
+    <rect x="820" y="660" width="200" height="60" rx="10" fill="#E8EEF7" stroke="#7A98C7"/>
+    <text x="920" y="688" text-anchor="middle" font-size="13" font-weight="700" fill="#1F3357">Канализация</text>
+    <text x="920" y="708" text-anchor="middle" font-size="11" fill="#5A6B85">самотёком</text>
+  </g>
+
+  <!-- Стрелки -->
+  <!-- ХВО → деаэратор -->
+  <line x1="240" y1="170" x2="320" y2="170" stroke="#27518F" stroke-width="2.5" marker-end="url(#aw)"/>
+  <!-- Деаэратор → насос -->
+  <line x1="560" y1="200" x2="620" y2="200" stroke="#27518F" stroke-width="2.5" marker-end="url(#aw)"/>
+  <!-- Насос → клапан → котёл -->
+  <line x1="700" y1="200" x2="780" y2="200" stroke="#27518F" stroke-width="2.5" marker-end="url(#aw)"/>
+  <line x1="820" y1="200" x2="870" y2="200" stroke="#27518F" stroke-width="2.5" marker-end="url(#aw)"/>
+  <!-- Котёл → пар к ГПЗ → потребитель -->
+  <line x1="1160" y1="170" x2="1210" y2="170" stroke="#C03A3A" stroke-width="3" marker-end="url(#as)"/>
+  <text x="1180" y="100" font-size="12" font-weight="700" fill="#C03A3A">пар потребителю →</text>
+
+  <!-- Котёл → верхняя продувка → FV -->
+  <line x1="930" y1="340" x2="930" y2="420" stroke="#C03A3A" stroke-width="2.5" marker-end="url(#as)"/>
+  <text x="940" y="385" font-size="11" font-weight="700" fill="#C03A3A">верхняя продувка</text>
+  <!-- FV → пар обратно в деаэратор -->
+  <path d="M 870 470 Q 700 470 600 380 Q 500 290 440 260" fill="none" stroke="#C03A3A" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#as)"/>
+  <text x="600" y="400" font-size="11" font-weight="700" fill="#C03A3A">flash-пар → деаэратор (возврат тепла)</text>
+  <!-- FV → BDV (горячий конденсат) -->
+  <line x1="870" y1="600" x2="750" y2="570" stroke="#27518F" stroke-width="2.5" marker-end="url(#aw)"/>
+
+  <!-- Нижняя продувка котла → BDV -->
+  <path d="M 1010 340 Q 1010 470 750 530" fill="none" stroke="#C03A3A" stroke-width="2.5" marker-end="url(#as)"/>
+  <text x="850" y="450" font-size="11" font-weight="700" fill="#C03A3A">нижняя продувка → BDV</text>
+
+  <!-- BDV → канализация -->
+  <line x1="750" y1="610" x2="820" y2="690" stroke="#27518F" stroke-width="3" marker-end="url(#aw)"/>
+
+  <!-- Возвратный конденсат -->
+  <line x1="320" y1="220" x2="180" y2="280" stroke="#2E7D32" stroke-width="2.5" marker-end="url(#ag)"/>
+  <text x="120" y="305" font-size="12" font-weight="700" fill="#2E7D32">возвратный конденсат от потребителя</text>
+
+  <!-- Подача холодной воды в BDV -->
+  <line x1="500" y1="450" x2="500" y2="500" stroke="#3F86C5" stroke-width="2.5" marker-end="url(#aw)"/>
+  <text x="510" y="470" font-size="11" font-weight="700" fill="#3F86C5">холодная вода</text>
+
+  <!-- Подпись -->
+  <text x="700" y="740" text-anchor="middle" font-size="12" fill="#6B7A93">Подпись: Общая схема паровой котельной с деаэратором, сепаратором продувок FV и баком охлаждения стоков BDV</text>
+</svg>
+
+  <div class="cap">Рис. 7. Общая схема паровой котельной с деаэратором, сепаратором продувок FV и баком охлаждения стоков BDV</div>
+</div>
+
+<h3>Совокупная финансовая выгода связки FV + BDV</h3>
+<table>
+<tr><th>Статья экономии</th><th>За счёт чего</th><th>Эффект</th></tr>
+<tr><td>Газ (топливо)</td><td>Flash-пар из FV греет воду в деаэраторе</td><td>−1...3 % годового расхода газа</td></tr>
+<tr><td>ХВО и реагенты</td><td>Возврат конденсата → меньше подпитки сырой водой</td><td>−5...10 % затрат на химводоподготовку</td></tr>
+<tr><td>Подпиточная вода</td><td>Меньше слива котловой воды в канализацию</td><td>−2...5 м³/сут на котёл</td></tr>
+<tr><td>Ремонт канализации</td><td>Нет термошока на чугун, пластик, бетонные лотки</td><td>Исключены аварии и переделки сети</td></tr>
+<tr><td>Штрафы / простой</td><td>Соответствие ФНП ОРПД и санитарным нормам</td><td>Нет предписаний Ростехнадзора и Роспотребнадзора</td></tr>
+<tr><td>Ресурс котла</td><td>Стабильная продувка, контроль TDS</td><td>Меньше накипи, продление ресурса дымогарных труб</td></tr>
+</table>
+
+<div class="good"><b>Итог по экономике.</b> Окупаемость связки FV + BDV — типично 1–2 отопительных сезона. Дальше — чистая прибыль владельца котельной.</div>
+</section>
+
+
+<section class="catalog">
+  <h2>Оборудование под ключ</h2>
+  <p class="lede">Полный комплект для паровой котельной — от котла до бака охлаждения стоков. Производство на площадке завода «Премиум Газ».</p>
+  <div class="cat-grid">
+    <div class="cat-card">
+      <div class="cat-img" style="background-image:url('assets/boilers.png')"></div>
+      <div class="cat-body">
+        <span class="cat-label">Основное оборудование</span>
+        <h3 class="cat-title">Паровые котлы</h3>
+        <p class="cat-desc">Жаротрубные паровые котлы Premium S/C/E производительностью от 250 кг/ч до 16 т/ч, давление 6–16 бар.</p>
+        <a class="cat-link" href="https://kotelpremium.ru/" target="_blank" rel="noopener">Подробнее на kotelpremium.ru →</a>
+      </div>
+    </div>
+    <div class="cat-card">
+      <div class="cat-img" style="background-image:url('assets/economizer.png')"></div>
+      <div class="cat-body">
+        <span class="cat-label">Тепловая утилизация</span>
+        <h3 class="cat-title">Экономайзеры</h3>
+        <p class="cat-desc">Контактные и поверхностные экономайзеры — рост КПД котла на 4–6 %, окупаемость 1–2 сезона.</p>
+        <a class="cat-link" href="https://kotelpremium.ru/" target="_blank" rel="noopener">Подробнее на kotelpremium.ru →</a>
+      </div>
+    </div>
+    <div class="cat-card">
+      <div class="cat-img" style="background-image:url('assets/deaerator.png')"></div>
+      <div class="cat-body">
+        <span class="cat-label">Водоподготовка и обвязка</span>
+        <h3 class="cat-title">Деаэраторы, FV, BDV</h3>
+        <p class="cat-desc">Атмосферные деаэраторы, сепараторы продувок и баки охлаждения стоков — связка, сертифицированная под ФНП ОРПД.</p>
+        <a class="cat-link" href="#deaerator">Подробнее ниже на странице →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="vybor">
+<h2>Как выбрать комплектацию — короткий чек-лист</h2>
+<table>
+<tr><th>Ситуация заказчика</th><th>Что брать</th></tr>
+<tr><td>Бюджет жёсткий, один котёл, расширения не будет, разбег 0,5 кг/см² устраивает</td><td><b>Стандарт</b></td></tr>
+<tr><td>Расширение «может быть», хочется оставить варианты, но переплачивать сейчас не готов</td><td><b>Комфорт</b> без опций</td></tr>
+<tr><td>Технолог требует разбег ≤ 0,2 кг/см², но котёл пока один</td><td><b>Комфорт + Модуляция</b></td></tr>
+<tr><td>Критичное производство, нужна максимальная надёжность, простой = миллионы убытков</td><td><b>Комфорт+</b></td></tr>
+<tr><td>Сразу несколько котлов в каскаде</td><td><b>Комфорт</b> или <b>Комфорт+</b> × N + каскадный шкаф + ГПЗ с электроприводом</td></tr>
+</table>
+
+<div class="note"><b>Финансовое правило.</b> Разница в цене между Стандартом и Комфортом — около 10 % от стоимости котла. Это «копейки» в сравнении с возможностью не менять котёл при расширении производства или появлении новых технологических требований.</div>
+
+<div class="cta">
+  <h3>Поможем подобрать комплектацию под ваше производство</h3>
+  <p>Звоните или оставьте заявку — пришлём расчёт и спецификацию по вашей задаче.</p>
+  <a href="tel:+78007005133">8 800 700 51 33</a>
+</div>
+
+</section>
+
+<section id="form" class="lead">
+  <h2>Получить расчёт стоимости</h2>
+  <p class="lede">Оставьте контакты — инженер свяжется в течение рабочего дня и пришлёт спецификацию по вашей задаче.</p>
+  <form class="lead-form" id="leadForm" action="https://kotelgavno.ru/send-lead.php" method="post">
+    <label>ФИО
+      <input type="text" name="name" required autocomplete="name" placeholder="Иван Иванов">
+    </label>
+    <label>Телефон
+      <input type="tel" name="phone" required autocomplete="tel" placeholder="+7 (___) ___-__-__">
+    </label>
+    <label class="full">Email
+      <input type="email" name="email" required autocomplete="email" placeholder="you@company.ru">
+    </label>
+    <label class="full">Опишите задачу
+      <textarea name="message" placeholder="Тип производства, потребность по пару (т/ч), давление, особенности"></textarea>
+    </label>
+    <div class="full"><button type="submit" class="lead-submit">Отправить заявку</button></div>
+    <p class="lead-foot full">Нажимая «Отправить», вы соглашаетесь с обработкой персональных данных.</p>
+    <div class="lead-msg" id="leadMsg"></div>
+  </form>
+</section>
+
+<script>
+(function(){
+  var f = document.getElementById('leadForm');
+  if(!f) return;
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var msg = document.getElementById('leadMsg');
+    var btn = f.querySelector('.lead-submit');
+    var fd = new FormData(f);
+    var name = fd.get('name') || '';
+    var phone = fd.get('phone') || '';
+    var email = fd.get('email') || '';
+    var message = fd.get('message') || '';
+    var payload = {
+      name: name,
+      phone: phone,
+      region: 'Email: ' + email + (message ? ' · Задача: ' + message : ''),
+      context: 'komplcld-lead',
+      timestamp: new Date().toISOString()
+    };
+    btn.disabled = true; btn.textContent = 'Отправляем…';
+    msg.className = 'lead-msg'; msg.textContent = '';
+    fetch(f.action, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    })
+      .then(function(r){ return r.text().then(function(t){ return { ok: r.ok, status: r.status, text: t }; }); })
+      .then(function(res){
+        if(res.ok){
+          msg.className = 'lead-msg ok';
+          msg.textContent = 'Спасибо! Заявка отправлена. Перезвоним в течение рабочего дня.';
+          f.reset();
+        } else {
+          throw new Error('HTTP ' + res.status);
+        }
+      })
+      .catch(function(err){
+        var body = name + '\n' + phone + '\n' + email + '\n\n' + message;
+        window.location.href = 'mailto:premium-gas@mail.ru?subject=' + encodeURIComponent('Заявка с сайта kotelgavno.ru/komplcldcld') + '&body=' + encodeURIComponent(body);
+        msg.className = 'lead-msg err';
+        msg.textContent = 'Не удалось отправить через сайт — открыли почтовый клиент с готовым письмом.';
+      })
+      .finally(function(){ btn.disabled = false; btn.textContent = 'Отправить заявку'; });
+  });
+})();
+</script>
+
+</div>
+
+<footer class="ftr">
+  <div class="ftr-inner">
+    <div>
+      <h5>ООО «Премиум Газ»</h5>
+      <p>Производство паровых и водогрейных котлов, экономайзеров, деаэраторов, обвязки для котельных «под ключ».</p>
+      <p><a href="tel:+78007005133">8 800 700 51 33</a> · <a href="mailto:premium-gas@mail.ru">premium-gas@mail.ru</a></p>
+      <p><a href="https://kotelpremium.ru" target="_blank" rel="noopener">kotelpremium.ru</a></p>
+    </div>
+    <div>
+      <h5>Соответствие стандартам</h5>
+      <ul>
+        <li>ФНП ОРПД (Ростехнадзор)</li>
+        <li>СНиП II-35-76 «Котельные установки»</li>
+        <li>ТР ТС 032/2013</li>
+        <li>ГОСТ Р 71918—2024</li>
+      </ul>
+    </div>
+    <div>
+      <h5>Разделы</h5>
+      <ul>
+        <li><a href="#sravnenie">Сравнение комплектаций</a></li>
+        <li><a href="#deaerator">Деаэратор</a></li>
+        <li><a href="#fv">FV-сепаратор</a></li>
+        <li><a href="#bdv">BDV-бак охлаждения</a></li>
+        <li><a href="#form">Получить расчёт</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ftr-bottom">
+    <span>© 2026 ООО «Премиум Газ». Все права защищены.</span>
+    <span>Контент носит информационный характер и не является публичной офертой.</span>
+  </div>
+</footer>
+
+</body>
+</html>
