@@ -16,13 +16,13 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kotelgavno.ru"),
-  title: "Комплектация паровой котельной Premium S",
+  title: "Паровой котел Premium S повышенной заводской готовности",
   description:
-    "Подбор парового котла Premium S, комплектации Стандарт, Комфорт или Комфорт+, FV, BDV, деаэратора и автоматики под режим производства.",
+    "Подбор парового котла Premium S, комплектации Стандарт, Комфорт или Комфорт Плюс, FV, BDV, деаэратора и автоматики под режим производства.",
   openGraph: {
-    title: "Паровая котельная без просадки давления",
+    title: "Паровой котел повышенной заводской готовности",
     description:
-      "B2B-калькулятор подбора Premium S, модуляции, FV, BDV и деаэратора.",
+      "3D-конфигуратор и инженерный подбор Premium S с обвязкой, автоматикой, FV, BDV и деаэратором.",
     url: "https://kotelgavno.ru/komplcld1/",
     siteName: "Премиум Газ",
     locale: "ru_RU",

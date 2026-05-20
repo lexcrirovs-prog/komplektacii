@@ -83,14 +83,14 @@ export const componentCatalog = [
     title: "BDV бак охлаждения стоков",
     price: "Цена по запросу",
     image: "/komplcld1/images/diagrams/blowdown-vessel-bdv.png",
-    description: "Охлаждает горячие стоки котельной до 40 °C и ниже перед сбросом.",
+    description: "Охлаждает горячие стоки парового узла до 40 °C и ниже перед сбросом.",
   },
   {
     id: "economizer",
     title: "Экономайзер",
     price: "Цена по запросу",
     image: "/komplcld1/images/brand/economizer.jpg",
-    description: "Дозабирает тепло дымовых газов и повышает КПД котельной.",
+    description: "Дозабирает тепло дымовых газов и повышает КПД парового объекта.",
   },
 ]
 

@@ -3,6 +3,7 @@ import {
   Activity,
   ArrowRight,
   BadgeCheck,
+  Cpu,
   Flame,
   Gauge,
   Phone,
@@ -20,8 +21,11 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { BoilerScene } from "@/components/landing/BoilerScene"
 import { CatalogExplorer } from "@/components/landing/CatalogExplorer"
 import { ClientEffects } from "@/components/landing/ClientEffects"
+import { ObjectMap } from "@/components/landing/ObjectMap"
+import { PremiumConfigurator } from "@/components/landing/PremiumConfigurator"
 import { SteamCalculator } from "@/components/landing/SteamCalculator"
 import { ThemeToggle } from "@/components/landing/ThemeToggle"
+import { TrustWall } from "@/components/landing/TrustWall"
 
 const painPoints = [
   {
@@ -40,7 +44,7 @@ const painPoints = [
     icon: Activity,
   },
   {
-    title: "Котельную сложно сдать",
+    title: "Горячие стоки нельзя сбрасывать напрямую",
     text: "Горячие стоки нужно охлаждать до 40 °C и ниже. BDV закрывает этот контур.",
     icon: ShieldCheck,
   },
@@ -49,22 +53,40 @@ const painPoints = [
 const packages = [
   {
     name: "Стандарт",
-    title: "Минимальная цена запуска",
-    price: "100% база",
-    points: ["Релейная автоматика", "Дискретные датчики уровня", "Разбег давления около 0,5 кг/см²", "Один котёл без каскада"],
+    title: "Надежный базовый вариант",
+    price: "минимальный CAPEX",
+    icon: ShieldCheck,
+    points: [
+      "подходит для стандартных производственных задач",
+      "допустимы колебания давления около 0,5 бар",
+      "нужен надежный котел без лишней автоматики",
+      "главный критерий — минимальный стартовый бюджет",
+    ],
   },
   {
     name: "Комфорт",
     title: "Оптимальный выбор",
-    price: "около 110%",
-    points: ["Программируемое реле", "Аналоговый датчик давления", "Опция модуляции питательной воды", "Резерв под каскад и расширение"],
+    price: "стабильность + резерв",
+    icon: Gauge,
+    points: [
+      "подходит, если критичны изменения давления 0,1-0,2 бар",
+      "нужна более стабильная работа котла",
+      "важна автоматизация и готовность к расширению",
+      "рекомендуется опция «Модуляция»",
+    ],
     featured: true,
   },
   {
-    name: "Комфорт+",
-    title: "Для дорогого простоя",
-    price: "125-130%",
-    points: ["ПЛК с дисплеем", "Самодиагностика датчиков раз в сутки", "Модуляция по умолчанию", "Готовность к каскаду"],
+    name: "Комфорт Плюс",
+    title: "Минимальный риск простоя",
+    price: "для критичных производств",
+    icon: Cpu,
+    points: [
+      "подходит, если остановки производства критичны",
+      "ПЛК, дисплей и датчики с самодиагностикой",
+      "модуляция питательной воды по умолчанию",
+      "максимальная надежность и готовность к каскаду",
+    ],
   },
 ]
 
@@ -73,7 +95,7 @@ const process = [
   "Подбор Premium S и комплектации",
   "КП с FV, BDV, деаэратором и автоматикой",
   "Производство и заводская интеграция",
-  "Пуск, настройка и передача службе эксплуатации",
+  "Быстрый пуск и передача службе эксплуатации",
 ]
 
 const faq = [
@@ -94,7 +116,7 @@ const faq = [
     a: "BDV нужен для безопасного охлаждения горячих стоков до 40 °C и ниже. FV ставят для возврата flash-пара в деаэратор и экономии топлива, ХВО и реагентов.",
   },
   {
-    q: "Почему Комфорт+ дороже, но выгоднее на критичном производстве?",
+    q: "Почему Комфорт Плюс дороже, но выгоднее на критичном производстве?",
     a: "В нём ПЛК, дисплей, самодиагностика датчиков, модуляция и готовность к каскаду уже собраны как заводская система. При дорогом простое это снижает риск аварий и ручных доработок.",
   },
 ]
@@ -112,8 +134,8 @@ const schema = {
     },
     {
       "@type": "Product",
-      name: "Паровые котлы Premium S",
-      category: "Паровые котлы и комплектующие котельной",
+      name: "Паровые котлы Premium S повышенной заводской готовности",
+      category: "Паровые котлы с обвязкой, автоматикой и заводской комплектацией",
       brand: { "@type": "Brand", name: "Premium" },
       offers: {
         "@type": "AggregateOffer",
@@ -150,9 +172,10 @@ export default function Home() {
               <Image src="/komplcld1/images/brand/logo.png" alt="Премиум Газ" width={132} height={48} priority className="h-11 w-auto brightness-0 invert" />
             </a>
             <nav className="hidden items-center gap-7 text-sm font-medium text-white/65 md:flex">
-              <a className="transition-colors hover:text-white" href="https://kotelgavno.ru/komplektacii/">3D Комплектации</a>
+              <a className="transition-colors hover:text-white" href="#configurator">3D конфигуратор</a>
               <a className="transition-colors hover:text-white" href="https://kotelpremium.ru/katalog">Продукция</a>
-              <a className="transition-colors hover:text-white" href="https://kotelgavno.ru/">Калькуляторы</a>
+              <a className="transition-colors hover:text-white" href="#calculator">Подбор</a>
+              <a className="transition-colors hover:text-white" href="#objects">Объекты</a>
               <a className="transition-colors hover:text-white" href="#catalog">Каталог</a>
             </nav>
             <div className="flex items-center gap-2">
@@ -168,35 +191,35 @@ export default function Home() {
         </header>
 
         <main>
-          <section className="relative overflow-hidden px-4 pb-16 pt-12 sm:px-6 lg:px-8 lg:pb-24 lg:pt-20">
+          <section className="relative overflow-hidden px-4 pb-10 pt-10 sm:px-6 lg:px-8 lg:pb-16 lg:pt-16">
             <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(180deg,rgba(255,255,255,0.04)_1px,transparent_1px)] bg-[size:72px_72px] opacity-30" />
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_18%_18%,rgba(255,107,53,0.18),transparent_32%),radial-gradient(circle_at_70%_6%,rgba(52,63,207,0.2),transparent_28%)]" />
-            <div className="relative mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[0.85fr_1.15fr]">
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_18%_18%,rgba(255,107,53,0.2),transparent_32%),radial-gradient(circle_at_70%_6%,rgba(52,63,207,0.24),transparent_30%),linear-gradient(180deg,rgba(7,8,10,0),#07080A_96%)]" />
+            <div className="relative mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-[0.86fr_1.14fr]">
               <div data-animate className="flex flex-col gap-8">
-                <h1 className="max-w-5xl text-5xl font-semibold leading-[1] tracking-tight text-balance md:text-6xl xl:text-7xl">
-                  Паровая котельная без просадки давления и потерь тепла
+                <h1 className="max-w-5xl text-5xl font-semibold leading-[0.96] tracking-tight text-balance md:text-6xl xl:text-7xl">
+                  Паровой котел повышенной заводской готовности
                 </h1>
                 <p className="max-w-2xl text-lg leading-8 text-white/70 md:text-xl">
-                  Подбираем Premium S, комплектацию Стандарт, Комфорт или Комфорт+,
-                  модуляцию питательной воды, FV, BDV и деаэратор под реальный режим производства.
+                  Premium S с обвязкой, деаэратором, датчиками, автоматикой, FV и BDV.
+                  Все узлы собраны и испытаны на заводе, чтобы быстрее выйти на рабочий пар на объекте.
                 </p>
                 <div className="flex flex-col gap-3 sm:flex-row">
                   <a
-                    href="#calculator"
+                    href="#configurator"
                     className="inline-flex h-12 items-center justify-center rounded-lg bg-[#FF6B35] px-6 text-base font-semibold text-[#1A1A1A] transition-transform hover:-translate-y-0.5 hover:bg-[#ff865c]"
                   >
-                    Подобрать паровой узел
+                    Собрать комплектацию
                     <ArrowRight className="ml-2" />
                   </a>
                   <a
-                    href="#lead"
+                    href="#calculator"
                     className="inline-flex h-12 items-center justify-center rounded-lg border border-white/15 bg-white/[0.04] px-6 text-base font-semibold text-white transition-colors hover:bg-white/10"
                   >
-                    Скачать каталог PDF
+                    Инженерный подбор
                   </a>
                 </div>
                 <div className="grid gap-3 sm:grid-cols-3">
-                  {["Premium S 500-5000 кг/ч", "8 и 12 бар", "FV + BDV + деаэратор"].map((item) => (
+                  {["Premium S 500-5000 кг/ч", "8 и 12 бар", "Стандарт / Комфорт / Комфорт Плюс"].map((item) => (
                     <div key={item} className="rounded-lg border border-white/10 bg-white/[0.04] p-4">
                       <p className="text-sm font-semibold text-white">{item}</p>
                     </div>
@@ -208,6 +231,8 @@ export default function Home() {
               </div>
             </div>
           </section>
+
+          <PremiumConfigurator />
 
           <section className="bg-[#F5F5F0] px-4 py-20 text-[#1A1A1A] sm:px-6 lg:px-8">
             <div className="mx-auto max-w-7xl">
@@ -238,16 +263,16 @@ export default function Home() {
               <div data-animate className="flex flex-col gap-5">
                 <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#FF9A70]">Решение</p>
                 <h2 className="text-4xl font-semibold tracking-tight md:text-6xl">
-                  Заводская комплектация вместо набора случайных узлов
+                  Заводская готовность вместо набора случайных узлов
                 </h2>
                 <p className="text-base leading-7 text-white/70">
-                  Система проектируется вокруг режима потребления пара: стабильность давления,
-                  ресурс котла, охлаждение стоков, возврат тепла продувок и возможность каскада.
+                  Котел проектируется как единый заводской продукт: корпус, обвязка, питание водой,
+                  автоматика, продувки, стоки и сценарий расширения работают в одной логике.
                 </p>
                 <div className="relative aspect-[16/10] overflow-hidden rounded-lg border border-white/10 bg-black">
                   <Image
                     src="/komplcld1/images/diagrams/boiler-room-integrated-scheme.png"
-                    alt="Схема паровой котельной с FV, BDV и деаэратором"
+                    alt="Схема парового котла с FV, BDV и деаэратором"
                     fill
                     className="object-contain p-4"
                     sizes="(min-width: 1024px) 40vw, 100vw"
@@ -259,7 +284,7 @@ export default function Home() {
                   ["Модуляция питательной воды", "Плавная подача воды удерживает давление около 0,2 кг/см²."],
                   ["FV", "Flash-пар уходит в деаэратор и возвращает тепло в цикл котла."],
                   ["BDV", "Горячие стоки охлаждаются до 40 °C и ниже перед канализацией."],
-                  ["Самодиагностика", "Комфорт+ проверяет аварийные датчики уровня раз в сутки."],
+                  ["Самодиагностика", "Комфорт Плюс проверяет аварийные датчики уровня раз в сутки."],
                 ].map(([title, text]) => (
                   <div key={title} className="grid gap-3 rounded-lg border border-white/10 bg-white/[0.04] p-5">
                     <h3 className="text-2xl font-semibold">{title}</h3>
@@ -270,46 +295,74 @@ export default function Home() {
             </div>
           </section>
 
-          <section className="bg-[#F5F5F0] px-4 py-20 text-[#1A1A1A] sm:px-6 lg:px-8">
+          <section className="bg-[#0B0D11] px-4 py-20 text-white sm:px-6 lg:px-8">
             <div className="mx-auto max-w-7xl">
               <div data-animate className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
                 <div className="max-w-3xl">
-                  <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#343FCF]">Комплектации</p>
+                  <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#FF9A70]">Комплектации</p>
                   <h2 className="mt-4 text-4xl font-semibold tracking-tight md:text-6xl">
-                    Три уровня автоматики под разную цену ошибки
+                    Три сценария эксплуатации. Один котел Premium S.
                   </h2>
                 </div>
-                <p className="max-w-md text-sm leading-6 text-black/60">
-                  Комфорт выделен как оптимальный выбор: небольшой прирост цены оставляет сценарии модуляции,
-                  каскада и расширения.
+                <p className="max-w-md text-sm leading-6 text-white/55">
+                  Разница не в названии. Разница в том, как котел держит давление,
+                  диагностирует датчики и снижает риск простоя.
                 </p>
               </div>
               <div data-animate className="mt-10 grid gap-4 lg:grid-cols-3">
                 {packages.map((item) => (
                   <Card
                     key={item.name}
-                    className={`border-black/10 bg-white ${item.featured ? "ring-2 ring-[#FF6B35]" : ""}`}
+                    className={`overflow-hidden border-white/10 bg-white/[0.045] text-white shadow-2xl shadow-black/30 backdrop-blur-xl ${item.featured ? "ring-2 ring-[#FF6B35]" : ""}`}
                   >
-                    <CardHeader>
+                    <CardHeader className="gap-5">
                       <div className="flex items-center justify-between gap-3">
-                        <Badge className={item.featured ? "bg-[#FF6B35] text-[#1A1A1A]" : "bg-black/[0.06] text-[#1A1A1A]"}>
+                        <Badge className={item.featured ? "bg-[#FF6B35] text-[#1A1A1A]" : "bg-white/10 text-white"}>
                           {item.title}
                         </Badge>
-                        <span className="text-sm font-semibold text-black/50">{item.price}</span>
+                        <item.icon className={item.featured ? "text-[#FF6B35]" : "text-[#343FCF]"} />
                       </div>
-                      <CardTitle className="text-4xl">{item.name}</CardTitle>
+                      <div>
+                        <CardTitle className="text-4xl">{item.name}</CardTitle>
+                        <p className="mt-2 text-sm font-semibold text-white/42">{item.price}</p>
+                      </div>
                     </CardHeader>
                     <CardContent>
                       <ul className="grid gap-3">
                         {item.points.map((point) => (
-                          <li key={point} className="flex gap-2 text-sm leading-6 text-black/65">
-                            <BadgeCheck className="mt-1 text-[#343FCF]" />
+                          <li key={point} className="flex gap-2 text-sm leading-6 text-white/62">
+                            <BadgeCheck className="mt-1 text-[#FF6B35]" />
                             <span>{point}</span>
                           </li>
                         ))}
                       </ul>
+                      <a
+                        href="#calculator"
+                        className={`mt-7 inline-flex h-11 w-full items-center justify-center rounded-lg border px-4 text-sm font-semibold transition-all ${
+                          item.featured
+                            ? "border-[#FF6B35] bg-[#FF6B35] text-[#08090B] hover:bg-[#ff865c]"
+                            : "border-white/10 bg-white/[0.03] text-white hover:bg-white hover:text-[#08090B]"
+                        }`}
+                      >
+                        Проверить по режиму
+                      </a>
                     </CardContent>
                   </Card>
+                ))}
+              </div>
+              <div data-animate className="mt-5 grid gap-3 rounded-[28px] border border-white/10 bg-black/24 p-4 md:grid-cols-4">
+                {[
+                  ["Разбег давления", "до 0,5 бар", "0,1-0,2 бар с модуляцией", "0,1-0,2 бар"],
+                  ["Автоматика", "базовая", "расширяемая", "ПЛК + дисплей"],
+                  ["Самодиагностика", "нет", "опция", "включена"],
+                  ["Риск простоя", "базовый", "снижен", "минимальный"],
+                ].map(([label, standard, comfort, plus]) => (
+                  <div key={label} className="rounded-2xl border border-white/10 bg-white/[0.035] p-4">
+                    <p className="text-xs uppercase tracking-[0.16em] text-white/35">{label}</p>
+                    <p className="mt-3 text-sm text-white/55">Стандарт: {standard}</p>
+                    <p className="mt-1 text-sm text-[#FFB59A]">Комфорт: {comfort}</p>
+                    <p className="mt-1 text-sm text-[#CAD0FF]">Комфорт Плюс: {plus}</p>
+                  </div>
                 ))}
               </div>
             </div>
@@ -317,33 +370,8 @@ export default function Home() {
 
           <SteamCalculator />
           <CatalogExplorer />
-
-          <section className="bg-[#151515] px-4 py-20 sm:px-6 lg:px-8">
-            <div className="mx-auto max-w-7xl">
-              <div data-animate className="max-w-3xl">
-                <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#FF9A70]">Доверие</p>
-                <h2 className="mt-4 text-4xl font-semibold tracking-tight md:text-6xl">
-                  Кейсы и доказательства без выдуманных цифр
-                </h2>
-              </div>
-              <div data-animate className="mt-10 grid gap-4 lg:grid-cols-3">
-                {[
-                  ["Пищевое производство", "{{TODO}} фото до/после, параметры пара, результат после модуляции."],
-                  ["Проектная организация", "{{TODO}} логотип клиента, схема поставки, состав КП."],
-                  ["Сервисный случай", "{{TODO}} отзыв видео, проблема, срок реакции, итог."],
-                ].map(([title, text]) => (
-                  <Card key={title} className="border-white/10 bg-white/[0.04] text-white">
-                    <CardHeader>
-                      <CardTitle className="text-2xl">{title}</CardTitle>
-                    </CardHeader>
-                    <CardContent>
-                      <p className="text-sm leading-6 text-white/60">{text}</p>
-                    </CardContent>
-                  </Card>
-                ))}
-              </div>
-            </div>
-          </section>
+          <ObjectMap />
+          <TrustWall />
 
           <section className="bg-[#F5F5F0] px-4 py-20 text-[#1A1A1A] sm:px-6 lg:px-8">
             <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.75fr_1.25fr]">
@@ -400,7 +428,7 @@ export default function Home() {
             <div>
               <Image src="/komplcld1/images/brand/logo.png" alt="Премиум Газ" width={132} height={48} className="h-11 w-auto brightness-0 invert" />
               <p className="mt-4 max-w-md text-sm leading-6 text-white/50">
-                Производство паровых и водогрейных котлов. Подбор комплектаций, автоматики и узлов паровой котельной.
+                Производство паровых котлов Premium S повышенной заводской готовности: обвязка, деаэратор, датчики, автоматика, FV и BDV.
               </p>
             </div>
             <div className="grid gap-3 text-sm text-white/60 md:justify-end md:text-right">
@@ -414,7 +442,7 @@ export default function Home() {
           </div>
         </footer>
 
-        <div className="fixed bottom-4 right-4 z-50 flex flex-col gap-2">
+        <div className="fixed bottom-4 right-4 z-50 hidden flex-col gap-2 sm:flex">
           <a
             href="#lead"
             className="inline-flex h-12 items-center justify-center rounded-lg bg-[#FF6B35] px-4 text-sm font-semibold text-[#1A1A1A] shadow-2xl shadow-black/40 transition-transform hover:-translate-y-0.5"

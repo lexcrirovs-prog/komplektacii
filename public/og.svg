@@ -12,10 +12,11 @@
     <rect x="54" y="210" width="54" height="44" rx="8" fill="#111827"/>
     <rect x="210" y="210" width="54" height="44" rx="8" fill="#111827"/>
   </g>
-  <text x="90" y="160" fill="#F5F5F0" font-family="Arial, sans-serif" font-size="68" font-weight="700">Паровая котельная</text>
-  <text x="90" y="240" fill="#F5F5F0" font-family="Arial, sans-serif" font-size="68" font-weight="700">без просадки давления</text>
-  <text x="90" y="330" fill="#FF6B35" font-family="Arial, sans-serif" font-size="34" font-weight="700">Premium S • Стандарт / Комфорт / Комфорт+</text>
-  <text x="90" y="395" fill="#B9B9B0" font-family="Arial, sans-serif" font-size="28">Подбор котла, модуляции, FV, BDV и деаэратора</text>
+  <text x="90" y="150" fill="#F5F5F0" font-family="Arial, sans-serif" font-size="62" font-weight="700">Паровой котел</text>
+  <text x="90" y="225" fill="#F5F5F0" font-family="Arial, sans-serif" font-size="62" font-weight="700">повышенной заводской</text>
+  <text x="90" y="300" fill="#F5F5F0" font-family="Arial, sans-serif" font-size="62" font-weight="700">готовности</text>
+  <text x="90" y="375" fill="#FF6B35" font-family="Arial, sans-serif" font-size="34" font-weight="700">Premium S • Стандарт / Комфорт / Комфорт Плюс</text>
+  <text x="90" y="440" fill="#B9B9B0" font-family="Arial, sans-serif" font-size="28">Обвязка, автоматика, FV, BDV и деаэратор</text>
   <defs>
     <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
       <path d="M72 0H0v72" fill="none" stroke="#fff" stroke-width="1"/>

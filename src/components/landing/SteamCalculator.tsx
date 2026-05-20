@@ -1,7 +1,7 @@
 "use client"
 
 import { useMemo, useState } from "react"
-import { ArrowRight, CheckCircle2, Loader2, Send, ShieldCheck } from "lucide-react"
+import { ArrowRight, CheckCircle2, ChevronLeft, Loader2, Send, ShieldCheck } from "lucide-react"
 
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
@@ -35,7 +35,7 @@ type Question = {
 }
 
 type Recommendation = {
-  packageName: "Стандарт" | "Комфорт" | "Комфорт + модуляция" | "Комфорт+"
+  packageName: "Стандарт" | "Комфорт" | "Комфорт + модуляция" | "Комфорт Плюс"
   reason: string
   pressureSpread: string
   boilerId: string
@@ -81,11 +81,23 @@ const questions: Question[] = [
   },
   {
     key: "budget",
-    title: "Что важнее по бюджету",
+    title: "Какой сценарий эксплуатации ближе",
     options: [
-      { value: "minimum", label: "Минимальная цена", helper: "Только чтобы работало" },
-      { value: "future", label: "Запас для развития" },
-      { value: "reliability", label: "Максимальная надёжность" },
+      {
+        value: "minimum",
+        label: "Стандарт: базовый запуск",
+        helper: "Надежный вариант, если колебания давления около 0,5 бар некритичны.",
+      },
+      {
+        value: "future",
+        label: "Комфорт: стабильность и автоматизация",
+        helper: "Если важны 0,1-0,2 бар, развитие, каскад или опция модуляции.",
+      },
+      {
+        value: "reliability",
+        label: "Комфорт Плюс: минимум простоя",
+        helper: "Если остановка производства дороже разницы в комплектации.",
+      },
     ],
   },
   {
@@ -177,12 +189,12 @@ function buildRecommendation(answers: Record<QuestionKey, string>): Recommendati
     reason = "Один котёл, жёсткий стартовый бюджет и допустимый разбег давления около 0,5 кг/см²."
     pressureSpread = "около 0,5 кг/см²"
   } else if (needsReliability) {
-    packageName = "Комфорт+"
+    packageName = "Комфорт Плюс"
     reason = "Дорогой простой требует ПЛК, самодиагностики датчиков и модуляции питательной воды по умолчанию."
     pressureSpread = "около 0,2 кг/см²"
   } else if (needsTightPressure) {
     packageName = "Комфорт + модуляция"
-    reason = "Технологии нужна стабильность давления, но полный набор Комфорт+ можно не закладывать сразу."
+    reason = "Технологии нужна стабильность давления, но полный набор Комфорт Плюс можно не закладывать сразу."
     pressureSpread = "около 0,2 кг/см²"
   } else if (wantsFuture) {
     packageName = "Комфорт"
@@ -204,7 +216,7 @@ function buildRecommendation(answers: Record<QuestionKey, string>): Recommendati
     notes.push("Для каскада шкаф должен видеть состояние главной паровой задвижки.")
   } else if (answers.cascade === "later") {
     equipment.push("Резерв под каскад")
-    notes.push("Комфорт или Комфорт+ оставляют сценарий расширения без смены котла.")
+    notes.push("Комфорт или Комфорт Плюс оставляют сценарий расширения без смены котла.")
   }
 
   return {
@@ -219,6 +231,7 @@ function buildRecommendation(answers: Record<QuestionKey, string>): Recommendati
 
 export function SteamCalculator() {
   const [answers, setAnswers] = useState<Record<QuestionKey, string>>(defaultAnswers)
+  const [step, setStep] = useState(0)
   const [form, setForm] = useState({ name: "", phone: "", email: "", message: "" })
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle")
   const [error, setError] = useState("")
@@ -229,12 +242,15 @@ export function SteamCalculator() {
     [recommendation.boilerId]
   )
 
-  const answered = Object.values(answers).filter(Boolean).length
-  const progress = Math.round((answered / questions.length) * 100)
+  const currentQuestion = questions[step]
+  const progress = Math.round(((step + 1) / questions.length) * 100)
 
   const updateAnswer = (key: QuestionKey, value: string) => {
     setAnswers((current) => ({ ...current, [key]: value }))
     reachGoal(`calc_${key}`)
+    if (step < questions.length - 1) {
+      window.setTimeout(() => setStep((current) => Math.min(current + 1, questions.length - 1)), 120)
+    }
   }
 
   const submitLead = async (event: React.FormEvent<HTMLFormElement>) => {
@@ -262,7 +278,7 @@ export function SteamCalculator() {
         .filter(Boolean)
         .join("\n\n"),
       package: recommendation.packageName,
-      category: "steam-boiler-room",
+      category: "steam-boiler-factory-ready",
       productId: boiler.id,
       budget: answers.budget,
       context: "komplcld1-landing",
@@ -315,7 +331,7 @@ export function SteamCalculator() {
                 <div>
                   <CardTitle className="text-2xl">Параметры объекта</CardTitle>
                   <CardDescription className="text-white/60">
-                    {answered} из {questions.length} ответов. Вопросы только про режим потребления пара.
+                    Шаг {step + 1} из {questions.length}. Вопросы только про режим потребления пара.
                   </CardDescription>
                 </div>
                 <Badge className="border-[#FF6B35]/40 bg-[#FF6B35]/15 text-[#FFD4C2]">
@@ -324,38 +340,77 @@ export function SteamCalculator() {
               </div>
               <Progress value={progress} className="h-2 bg-white/10" />
             </CardHeader>
-            <CardContent className="grid gap-5">
-              {questions.map((question) => (
-                <fieldset key={question.key} className="grid gap-3 rounded-lg border border-white/10 bg-black/20 p-4">
-                  <legend className="px-1 text-sm font-semibold text-white/90">{question.title}</legend>
-                  <div className="flex flex-wrap gap-2">
-                    {question.options.map((option) => {
-                      const selected = answers[question.key] === option.value
-                      return (
-                        <button
-                          key={option.value}
-                          type="button"
-                          onClick={() => updateAnswer(question.key, option.value)}
-                          className={cn(
-                            "group min-h-11 rounded-lg border px-4 py-2 text-left text-sm font-medium transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]",
-                            selected
-                              ? "border-[#FF6B35] bg-[#FF6B35] text-[#1A1A1A] shadow-lg shadow-[#FF6B35]/20"
-                              : "border-white/10 bg-white/[0.03] text-white/75 hover:border-[#FF6B35]/60 hover:bg-white/[0.07]"
-                          )}
-                          aria-pressed={selected}
-                        >
-                          <span className="block">{option.label}</span>
-                          {option.helper ? (
-                            <span className={cn("mt-1 block text-xs", selected ? "text-black/70" : "text-white/45")}>
-                              {option.helper}
-                            </span>
-                          ) : null}
-                        </button>
-                      )
-                    })}
-                  </div>
-                </fieldset>
-              ))}
+            <CardContent className="grid gap-6">
+              <div className="grid gap-2 md:grid-cols-8">
+                {questions.map((question, index) => (
+                  <button
+                    key={question.key}
+                    type="button"
+                    onClick={() => setStep(index)}
+                    className={cn(
+                      "h-2 rounded-full transition-all",
+                      index <= step ? "bg-[#FF6B35]" : "bg-white/12"
+                    )}
+                    aria-label={`Перейти к шагу ${index + 1}`}
+                  />
+                ))}
+              </div>
+
+              <fieldset className="grid gap-5 rounded-[28px] border border-white/10 bg-black/24 p-5 md:p-7">
+                <legend className="px-1 text-xl font-semibold text-white md:text-2xl">
+                  {currentQuestion.title}
+                </legend>
+                <div className="grid gap-3 md:grid-cols-3">
+                  {currentQuestion.options.map((option) => {
+                    const selected = answers[currentQuestion.key] === option.value
+                    return (
+                      <button
+                        key={option.value}
+                        type="button"
+                        onClick={() => updateAnswer(currentQuestion.key, option.value)}
+                        className={cn(
+                          "group min-h-[118px] rounded-2xl border p-4 text-left text-sm font-medium transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF6B35]",
+                          selected
+                            ? "border-[#FF6B35] bg-[#FF6B35] text-[#1A1A1A] shadow-lg shadow-[#FF6B35]/20"
+                            : "border-white/10 bg-white/[0.035] text-white/75 hover:-translate-y-0.5 hover:border-[#FF6B35]/60 hover:bg-white/[0.07]"
+                        )}
+                        aria-pressed={selected}
+                      >
+                        <span className="block text-base font-semibold">{option.label}</span>
+                        {option.helper ? (
+                          <span className={cn("mt-2 block text-xs leading-5", selected ? "text-black/70" : "text-white/45")}>
+                            {option.helper}
+                          </span>
+                        ) : null}
+                      </button>
+                    )
+                  })}
+                </div>
+                <div className="flex flex-col justify-between gap-3 sm:flex-row">
+                  <Button
+                    type="button"
+                    variant="outline"
+                    className="h-11 border-white/10 bg-transparent text-white hover:bg-white/10"
+                    onClick={() => setStep((current) => Math.max(0, current - 1))}
+                    disabled={step === 0}
+                  >
+                    <ChevronLeft data-icon="inline-start" />
+                    Назад
+                  </Button>
+                  <Button
+                    type="button"
+                    className="h-11 bg-[#FF6B35] text-[#1A1A1A] hover:bg-[#ff865c]"
+                    onClick={() =>
+                      step === questions.length - 1
+                        ? scrollToForm()
+                        : setStep((current) => Math.min(questions.length - 1, current + 1))
+                    }
+                  >
+                    {step === questions.length - 1 ? "Перейти к заявке" : "Следующий шаг"}
+                    <ArrowRight data-icon="inline-end" />
+                  </Button>
+                </div>
+              </fieldset>
             </CardContent>
           </Card>
         </div>
