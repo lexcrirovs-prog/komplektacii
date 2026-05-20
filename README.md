@@ -1,32 +1,52 @@
-# Комплектации паровых котлов
+# Комплектация паровых котельных `/komplcld1`
 
-Статическая страница для `https://kotelgavno.ru/komplcld/`.
+Next.js 15 лендинг для подбора парового котла Premium S, комплектации и узлов FV, BDV, деаэратора.
 
-## Состав
+## Команды
 
-- `index.html` — семантическая HTML-страница.
-- `assets/styles.css` — стили в гибридной стилистике kotelpremium.ru и industrial precision.
-- `assets/app.js` — мобильное меню, плавный скролл, выбор комплектации, валидация и отправка формы.
-- `assets/img/brand/*` — брендовые изображения с kotelpremium.ru.
-- `assets/img/diagrams/*` — схемы из `kotelpremium_komplektacii.docx`.
+```bash
+npm install
+npm run dev
+npm run lint
+npm run build
+```
+
+Локально страница открывается по адресу:
+
+```text
+http://localhost:3000/komplcld1/
+```
+
+Статический экспорт создаётся в `out/`. Для Beget содержимое `out/` нужно загрузить в каталог домена так, чтобы `index.html` лежал в `/komplcld1/`.
+
+## Переменные окружения
+
+Скопируйте `.env.example` в `.env`.
+
+```text
+NEXT_PUBLIC_FORM_ENDPOINT=/send-lead.php
+NEXT_PUBLIC_YANDEX_METRIKA_ID=
+NEXT_PUBLIC_PDF_URL=
+```
+
+## Источники контента
+
+- Цены паровых котлов: https://kotelpremium.ru/katalog/parovye-kotly
+- Цены водогрейных котлов: https://kotelpremium.ru/katalog/vodogrejnye-kotly
+- Комплектации: `C:\Users\Алексей\Downloads\Презентация пар\kotelpremium_komplektacii.docx`
+- FV/BDV: `C:\Users\Алексей\Downloads\Презентация пар\FV_BDV_описание.docx`
 
 ## Деплой
 
-Содержимое репозитория загружается в папку домена:
-
-```text
-/komplcld/
+```bash
+npm run build
 ```
 
-Форма отправляет JSON на существующий обработчик сайта:
+Проверить, что существующие маршруты не меняются:
 
-```text
-/send-lead.php
+```bash
+curl -I https://kotelgavno.ru/
+curl -I https://kotelgavno.ru/komplcld/
+curl -I https://kotelgavno.ru/komplektacii/
+curl -I https://kotelgavno.ru/komplcld1/
 ```
-
-## Источники
-
-- `C:/Users/Алексей/Downloads/Презентация пар/kotelpremium_komplektacii.docx`
-- `C:/Users/Алексей/Downloads/Комплектации для сайта.md2`
-- https://kotelpremium.ru/
-- https://kotelgavno.ru/
