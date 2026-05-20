@@ -1,6 +1,11 @@
-# Паровой котел повышенной заводской готовности `/komplcld1`
+# Паровой котел повышенной заводской готовности
 
 Next.js 15 лендинг для подбора парового котла Premium S повышенной заводской готовности: обвязка, автоматика, FV, BDV, деаэратор и уровни комплектаций.
+
+## Живые версии
+
+- `https://kotelgavno.ru/komplcld1/` — предыдущий вариант страницы.
+- `https://kotelgavno.ru/komplcld2/` — premium-редизайн с 3D-конфигуратором.
 
 ## Команды
 
@@ -17,7 +22,14 @@ npm run build
 http://localhost:3000/komplcld1/
 ```
 
-Статический экспорт создаётся в `out/`. Для Beget содержимое `out/` нужно загрузить в каталог домена так, чтобы `index.html` лежал в `/komplcld1/`.
+Статический экспорт создаётся в `out/`. Базовый путь задаётся переменной `NEXT_PUBLIC_SITE_BASE_PATH`.
+Для сборки редизайна под `/komplcld2/`:
+
+```powershell
+$env:NEXT_PUBLIC_SITE_BASE_PATH='/komplcld2'; npm run build
+```
+
+Для Beget содержимое `out/` нужно загрузить в каталог домена так, чтобы `index.html` лежал в выбранной папке маршрута.
 
 ## Переменные окружения
 
@@ -25,6 +37,7 @@ http://localhost:3000/komplcld1/
 
 ```text
 NEXT_PUBLIC_FORM_ENDPOINT=/send-lead.php
+NEXT_PUBLIC_SITE_BASE_PATH=/komplcld1
 NEXT_PUBLIC_YANDEX_METRIKA_ID=
 NEXT_PUBLIC_PDF_URL=
 ```
@@ -49,4 +62,5 @@ curl -I https://kotelgavno.ru/
 curl -I https://kotelgavno.ru/komplcld/
 curl -I https://kotelgavno.ru/komplektacii/
 curl -I https://kotelgavno.ru/komplcld1/
+curl -I https://kotelgavno.ru/komplcld2/
 ```

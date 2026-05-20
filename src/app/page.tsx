@@ -26,6 +26,7 @@ import { PremiumConfigurator } from "@/components/landing/PremiumConfigurator"
 import { SteamCalculator } from "@/components/landing/SteamCalculator"
 import { ThemeToggle } from "@/components/landing/ThemeToggle"
 import { TrustWall } from "@/components/landing/TrustWall"
+import { sitePath } from "@/lib/site-path"
 
 const painPoints = [
   {
@@ -169,7 +170,7 @@ export default function Home() {
         <header className="sticky top-0 z-40 border-b border-white/10 bg-[#1A1A1A]/85 backdrop-blur-xl">
           <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
             <a href="https://kotelgavno.ru/" className="flex items-center gap-3" aria-label="Премиум Газ">
-              <Image src="/komplcld1/images/brand/logo.png" alt="Премиум Газ" width={132} height={48} priority className="h-11 w-auto brightness-0 invert" />
+              <Image src={sitePath("/images/brand/logo.png")} alt="Премиум Газ" width={132} height={48} priority className="h-11 w-auto brightness-0 invert" />
             </a>
             <nav className="hidden items-center gap-7 text-sm font-medium text-white/65 md:flex">
               <a className="transition-colors hover:text-white" href="#configurator">3D конфигуратор</a>
@@ -271,7 +272,7 @@ export default function Home() {
                 </p>
                 <div className="relative aspect-[16/10] overflow-hidden rounded-lg border border-white/10 bg-black">
                   <Image
-                    src="/komplcld1/images/diagrams/boiler-room-integrated-scheme.png"
+                    src={sitePath("/images/diagrams/boiler-room-integrated-scheme.png")}
                     alt="Схема парового котла с FV, BDV и деаэратором"
                     fill
                     className="object-contain p-4"
@@ -426,7 +427,7 @@ export default function Home() {
         <footer className="border-t border-white/10 bg-[#050505] px-4 py-10 sm:px-6 lg:px-8">
           <div className="mx-auto grid max-w-7xl gap-8 md:grid-cols-[1fr_1fr]">
             <div>
-              <Image src="/komplcld1/images/brand/logo.png" alt="Премиум Газ" width={132} height={48} className="h-11 w-auto brightness-0 invert" />
+              <Image src={sitePath("/images/brand/logo.png")} alt="Премиум Газ" width={132} height={48} className="h-11 w-auto brightness-0 invert" />
               <p className="mt-4 max-w-md text-sm leading-6 text-white/50">
                 Производство паровых котлов Premium S повышенной заводской готовности: обвязка, деаэратор, датчики, автоматика, FV и BDV.
               </p>

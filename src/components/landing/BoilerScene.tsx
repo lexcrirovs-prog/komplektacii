@@ -2,6 +2,8 @@
 
 import { useEffect, useRef } from "react"
 
+import { sitePath } from "@/lib/site-path"
+
 export function BoilerScene() {
   const canvasRef = useRef<HTMLCanvasElement>(null)
 
@@ -62,7 +64,7 @@ export function BoilerScene() {
 
       const load = (name: string) =>
         new Promise<import("three").Object3D>((resolve, reject) => {
-          loader.load(`/komplcld1/models/${name}.glb`, (gltf) => resolve(gltf.scene), undefined, reject)
+          loader.load(sitePath(`/models/${name}.glb`), (gltf) => resolve(gltf.scene), undefined, reject)
         })
 
       const fitModel = (

@@ -10,6 +10,7 @@ import { Input } from "@/components/ui/input"
 import { Progress } from "@/components/ui/progress"
 import { Textarea } from "@/components/ui/textarea"
 import { formatRub, steamBoilers } from "@/data/products"
+import { SITE_BASE_PATH } from "@/lib/site-path"
 import { cn } from "@/lib/utils"
 
 type QuestionKey =
@@ -281,7 +282,7 @@ export function SteamCalculator() {
       category: "steam-boiler-factory-ready",
       productId: boiler.id,
       budget: answers.budget,
-      context: "komplcld1-landing",
+      context: `${SITE_BASE_PATH.replace("/", "") || "root"}-landing`,
       calculator: answers,
       recommendation,
       utm: getUtm(),

@@ -1,3 +1,5 @@
+import { sitePath } from "@/lib/site-path"
+
 export type BoilerKind = "steam" | "hot-water"
 
 export type BoilerProduct = {
@@ -68,28 +70,28 @@ export const componentCatalog = [
     id: "deaerator",
     title: "Деаэратор",
     price: "Цена по запросу",
-    image: "/komplcld1/images/brand/deaerator.jpg",
+    image: sitePath("/images/brand/deaerator.jpg"),
     description: "Удаляет O2 и CO2, подогревает питательную воду до 104 °C и защищает котел от коррозии.",
   },
   {
     id: "fv",
     title: "FV сепаратор продувок",
     price: "Цена по запросу",
-    image: "/komplcld1/images/diagrams/flash-vessel-fv.png",
+    image: sitePath("/images/diagrams/flash-vessel-fv.png"),
     description: "Возвращает flash-пар в деаэратор и снижает расход газа на 1-3%.",
   },
   {
     id: "bdv",
     title: "BDV бак охлаждения стоков",
     price: "Цена по запросу",
-    image: "/komplcld1/images/diagrams/blowdown-vessel-bdv.png",
+    image: sitePath("/images/diagrams/blowdown-vessel-bdv.png"),
     description: "Охлаждает горячие стоки парового узла до 40 °C и ниже перед сбросом.",
   },
   {
     id: "economizer",
     title: "Экономайзер",
     price: "Цена по запросу",
-    image: "/komplcld1/images/brand/economizer.jpg",
+    image: sitePath("/images/brand/economizer.jpg"),
     description: "Дозабирает тепло дымовых газов и повышает КПД парового объекта.",
   },
 ]

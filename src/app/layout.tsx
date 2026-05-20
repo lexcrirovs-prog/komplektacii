@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { SITE_URL, sitePath } from "@/lib/site-path";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -23,13 +24,13 @@ export const metadata: Metadata = {
     title: "Паровой котел повышенной заводской готовности",
     description:
       "3D-конфигуратор и инженерный подбор Premium S с обвязкой, автоматикой, FV, BDV и деаэратором.",
-    url: "https://kotelgavno.ru/komplcld1/",
+    url: SITE_URL,
     siteName: "Премиум Газ",
     locale: "ru_RU",
     type: "website",
-    images: ["/komplcld1/og.svg"],
+    images: [sitePath("/og.svg")],
   },
-  manifest: "/komplcld1/manifest.webmanifest",
+  manifest: sitePath("/manifest.webmanifest"),
 };
 
 export default function RootLayout({

@@ -1,8 +1,11 @@
 import type { NextConfig } from "next";
 
+const rawBasePath = process.env.NEXT_PUBLIC_SITE_BASE_PATH ?? "/komplcld1";
+const basePath = rawBasePath === "/" ? undefined : rawBasePath.replace(/\/+$/, "");
+
 const nextConfig: NextConfig = {
   output: "export",
-  basePath: "/komplcld1",
+  ...(basePath ? { basePath } : {}),
   trailingSlash: true,
   images: {
     unoptimized: true,

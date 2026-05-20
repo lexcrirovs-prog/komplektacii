@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react"
 import { ArrowRight, Cpu, Droplets, Gauge, RotateCcw, ShieldCheck, Sparkles, Thermometer } from "lucide-react"
 
 import { Badge } from "@/components/ui/badge"
+import { sitePath } from "@/lib/site-path"
 import { cn } from "@/lib/utils"
 
 type PackageKey = "standard" | "comfort" | "comfortPlus"
@@ -107,7 +108,7 @@ function ConfiguratorCanvas({ packageKey, activeAddons }: SceneOptions) {
       }
 
       const addModel = async (name: string, position: [number, number, number], scale = 0.001, rotation: [number, number, number] = [0, 0, 0], color?: string) => {
-        const model = await load(`/komplcld1/models/${name}.glb`)
+        const model = await load(sitePath(`/models/${name}.glb`))
         if (disposed) return
         fitModel(model, position, scale, rotation)
         setMaterial(model, color)
