@@ -5,7 +5,7 @@ Next.js 15 лендинг для подбора парового котла Prem
 ## Живые версии
 
 - `https://kotelgavno.ru/komplcld1/` — предыдущий вариант страницы.
-- `https://kotelgavno.ru/komplcld2/` — premium-редизайн с 3D-конфигуратором.
+- `https://kotelgavno.ru/komplcld2/` — легкий premium-редизайн без интерактивной модели.
 
 ## Команды
 
@@ -19,7 +19,7 @@ npm run build
 Локально страница открывается по адресу:
 
 ```text
-http://localhost:3000/komplcld1/
+http://localhost:3000/komplcld2/
 ```
 
 Статический экспорт создаётся в `out/`. Базовый путь задаётся переменной `NEXT_PUBLIC_SITE_BASE_PATH`.
@@ -37,7 +37,7 @@ $env:NEXT_PUBLIC_SITE_BASE_PATH='/komplcld2'; npm run build
 
 ```text
 NEXT_PUBLIC_FORM_ENDPOINT=/send-lead.php
-NEXT_PUBLIC_SITE_BASE_PATH=/komplcld1
+NEXT_PUBLIC_SITE_BASE_PATH=/komplcld2
 NEXT_PUBLIC_YANDEX_METRIKA_ID=
 NEXT_PUBLIC_PDF_URL=
 ```

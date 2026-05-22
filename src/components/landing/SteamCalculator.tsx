@@ -9,7 +9,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Input } from "@/components/ui/input"
 import { Progress } from "@/components/ui/progress"
 import { Textarea } from "@/components/ui/textarea"
-import { formatRub, steamBoilers } from "@/data/products"
+import { steamBoilers } from "@/data/products"
 import { SITE_BASE_PATH } from "@/lib/site-path"
 import { cn } from "@/lib/utils"
 
@@ -112,7 +112,7 @@ const questions: Question[] = [
   },
   {
     key: "savings",
-    title: "Нужна максимальная экономия топлива, ХВО и реагентов",
+    title: "Нужна максимальная экономия топлива и воды",
     options: [
       { value: "max", label: "Да" },
       { value: "nice", label: "Желательно" },
@@ -209,7 +209,7 @@ function buildRecommendation(answers: Record<QuestionKey, string>): Recommendati
 
   if (answers.savings === "max" || answers.savings === "nice") {
     equipment.push("FV")
-    notes.push("FV возвращает flash-пар в деаэратор, экономит 1-3% газа и 5-10% затрат на ХВО.")
+    notes.push("FV возвращает flash-пар в деаэратор и снижает тепловые потери с продувкой.")
   }
 
   if (answers.cascade === "yes") {
@@ -217,7 +217,7 @@ function buildRecommendation(answers: Record<QuestionKey, string>): Recommendati
     notes.push("Для каскада шкаф должен видеть состояние главной паровой задвижки.")
   } else if (answers.cascade === "later") {
     equipment.push("Резерв под каскад")
-    notes.push("Комфорт или Комфорт Плюс оставляют сценарий расширения без смены котла.")
+    notes.push("Комфорт или Комфорт плюс оставляют сценарий расширения без смены котла.")
   }
 
   return {
@@ -428,7 +428,7 @@ export function SteamCalculator() {
                   Рекомендуем: PREMIUM S-{boiler.capacity} {boiler.pressureBar} бар
                 </CardTitle>
                 <CardDescription className="mt-2 text-base text-black/60">
-                  Цена котла: <span className="font-semibold text-black">{formatRub(boiler.priceRub)}</span>
+                  Комплектация уточняется инженером по режиму объекта
                 </CardDescription>
               </div>
             </CardHeader>
@@ -458,7 +458,7 @@ export function SteamCalculator() {
                         <CheckCircle2 className="text-[#FF6B35]" data-icon="inline-start" />
                         {item}
                       </span>
-                      <span className="text-xs text-black/50">Цена по запросу</span>
+                      <span className="text-xs text-black/50">По режиму объекта</span>
                     </div>
                   ))}
                 </div>
@@ -551,7 +551,7 @@ export function SteamCalculator() {
             ) : null}
             <Button type="submit" className="h-12 bg-[#1A1A1A] text-[#F5F5F0] hover:bg-black" disabled={status === "sending"}>
               {status === "sending" ? <Loader2 className="animate-spin" data-icon="inline-start" /> : <Send data-icon="inline-start" />}
-              Получить расчёт стоимости
+              Получить инженерный подбор
             </Button>
           </form>
         </Card>

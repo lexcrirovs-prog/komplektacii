@@ -1,4 +1,4 @@
-const rawBasePath = process.env.NEXT_PUBLIC_SITE_BASE_PATH ?? "/komplcld1"
+const rawBasePath = process.env.NEXT_PUBLIC_SITE_BASE_PATH ?? "/komplcld2"
 
 export const SITE_BASE_PATH =
   rawBasePath === "/" ? "" : rawBasePath.replace(/\/+$/, "")

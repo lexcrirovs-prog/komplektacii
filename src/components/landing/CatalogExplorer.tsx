@@ -7,7 +7,7 @@ import { ArrowUpRight, Gauge, PackageCheck } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
-import { componentCatalog, formatRub, hotWaterBoilers, steamBoilers } from "@/data/products"
+import { componentCatalog, hotWaterBoilers, steamBoilers } from "@/data/products"
 import { cn } from "@/lib/utils"
 
 type CatalogMode = "steam" | "water" | "components"
@@ -33,11 +33,10 @@ export function CatalogExplorer() {
           <div className="max-w-3xl">
             <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#343FCF]">Каталог</p>
             <h2 className="mt-4 text-4xl font-semibold tracking-tight md:text-6xl">
-              Котлы с реальными ценами. Узлы по запросу.
+              Котлы и узлы подбираются по режиму объекта.
             </h2>
             <p className="mt-4 text-base leading-7 text-black/60">
-              Цены на паровые и водогрейные котлы взяты из официальных JSON-LD каталогов.
-              FV, BDV, деаэраторы и автоматика рассчитываются по объекту.
+              FV, BDV, деаэраторы, автоматика и модель котла уточняются инженером после разбора задачи.
             </p>
           </div>
           <div className="flex flex-wrap gap-2">
@@ -102,9 +101,9 @@ export function CatalogExplorer() {
                     <div className="rounded-lg bg-black/[0.04] p-3">
                       <p className="flex items-center gap-1 text-xs uppercase tracking-[0.14em] text-black/45">
                         <PackageCheck data-icon="inline-start" />
-                        Цена
+                        Подбор
                       </p>
-                      <p className="mt-2 text-xl font-semibold">{formatRub(item.priceRub)}</p>
+                      <p className="mt-2 text-xl font-semibold">по объекту</p>
                     </div>
                   </div>
                   <a
