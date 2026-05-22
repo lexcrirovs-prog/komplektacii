@@ -1,0 +1,10 @@
+services:
+  komplcld1:
+    build:
+      context: .
+      args:
+        NEXT_PUBLIC_SITE_BASE_PATH: ${NEXT_PUBLIC_SITE_BASE_PATH:-/komplcld2}
+    ports:
+      - "8080:80"
+    env_file:
+      - .env

@@ -1,32 +1,66 @@
-# Комплектации паровых котлов
+# Паровой котел повышенной заводской готовности
 
-Статическая страница для `https://kotelgavno.ru/komplcld/`.
+Next.js 15 лендинг для подбора парового котла Premium S повышенной заводской готовности: обвязка, автоматика, FV, BDV, деаэратор и уровни комплектаций.
 
-## Состав
+## Живые версии
 
-- `index.html` — семантическая HTML-страница.
-- `assets/styles.css` — стили в гибридной стилистике kotelpremium.ru и industrial precision.
-- `assets/app.js` — мобильное меню, плавный скролл, выбор комплектации, валидация и отправка формы.
-- `assets/img/brand/*` — брендовые изображения с kotelpremium.ru.
-- `assets/img/diagrams/*` — схемы из `kotelpremium_komplektacii.docx`.
+- `https://kotelgavno.ru/komplcld1/` — предыдущий вариант страницы.
+- `https://kotelgavno.ru/komplcld2/` — легкий premium-редизайн без интерактивной модели.
+
+## Команды
+
+```bash
+npm install
+npm run dev
+npm run lint
+npm run build
+```
+
+Локально страница открывается по адресу:
+
+```text
+http://localhost:3000/komplcld2/
+```
+
+Статический экспорт создаётся в `out/`. Базовый путь задаётся переменной `NEXT_PUBLIC_SITE_BASE_PATH`.
+Для сборки редизайна под `/komplcld2/`:
+
+```powershell
+$env:NEXT_PUBLIC_SITE_BASE_PATH='/komplcld2'; npm run build
+```
+
+Для Beget содержимое `out/` нужно загрузить в каталог домена так, чтобы `index.html` лежал в выбранной папке маршрута.
+
+## Переменные окружения
+
+Скопируйте `.env.example` в `.env`.
+
+```text
+NEXT_PUBLIC_FORM_ENDPOINT=/send-lead.php
+NEXT_PUBLIC_SITE_BASE_PATH=/komplcld2
+NEXT_PUBLIC_YANDEX_METRIKA_ID=
+NEXT_PUBLIC_PDF_URL=
+```
+
+## Источники контента
+
+- Цены паровых котлов: https://kotelpremium.ru/katalog/parovye-kotly
+- Цены водогрейных котлов: https://kotelpremium.ru/katalog/vodogrejnye-kotly
+- Комплектации: `C:\Users\Алексей\Downloads\Презентация пар\kotelpremium_komplektacii.docx`
+- FV/BDV: `C:\Users\Алексей\Downloads\Презентация пар\FV_BDV_описание.docx`
 
 ## Деплой
 
-Содержимое репозитория загружается в папку домена:
-
-```text
-/komplcld/
+```bash
+npm run build
 ```
 
-Форма отправляет JSON на существующий обработчик сайта:
+Проверить, что существующие маршруты не меняются:
 
-```text
-/send-lead.php
+```bash
+curl -I https://kotelgavno.ru/
+curl -I https://kotelgavno.ru/komplcld/
+curl -I https://kotelgavno.ru/komplektacii/
+curl -I https://kotelgavno.ru/komplcld1/
+curl -I https://kotelgavno.ru/komplcld2/
 ```
-
-## Источники
-
-- `C:/Users/Алексей/Downloads/Презентация пар/kotelpremium_komplektacii.docx`
-- `C:/Users/Алексей/Downloads/Комплектации для сайта.md2`
-- https://kotelpremium.ru/
-- https://kotelgavno.ru/
